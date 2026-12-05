@@ -82,9 +82,10 @@ h1 em::after{content:"";position:absolute;inset-inline:0;bottom:.04em;height:.07
 .mark .dot{fill:var(--a);animation:drop 1s .9s cubic-bezier(.3,1.6,.5,1) backwards,pulse2 3s 2s infinite;transform-box:fill-box;transform-origin:center}
 .ticker{border-block:1px solid var(--line);overflow:hidden;padding:20px 0;background:rgba(255,255,255,.015)}
 .track{display:flex;gap:34px;width:max-content;animation:tick 38s linear infinite;font:600 22px/1 'Space Grotesk','IBM Plex Sans Arabic';color:var(--mut);white-space:nowrap}
-[dir=rtl] .track{animation-direction:reverse}
+[dir=rtl] .track{animation-name:tickrtl}
 .track i{width:8px;height:8px;border-radius:50%;background:var(--a);align-self:center}
 @keyframes tick{to{transform:translateX(-50%)}}
+@keyframes tickrtl{to{transform:translateX(50%)}}
 @keyframes grow{from{transform:scaleY(0)}}
 @keyframes drop{from{transform:translateY(-120px) scale(.2);opacity:0}}
 @keyframes pulse{50%{box-shadow:0 0 0 8px rgba(255,90,54,0)}}
