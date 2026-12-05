@@ -302,6 +302,17 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 .hv-c h1 span,.hv-c h1 em{display:inline}
 .sl img,.slides img{width:100%;height:100%;object-fit:cover;object-position:top}
 @media(max-width:900px){.hv.hv-c h1{font-size:clamp(38px,11vw,60px)}.hb-vis{padding-top:34px}}
+/* hero copy v2 */
+.hero h1,.hv h1{text-wrap:balance}
+.hero h1 em{display:inline}
+.hl2{font:500 clamp(20px,2.4vw,28px)/1.3 'Space Grotesk','IBM Plex Sans Arabic',sans-serif;letter-spacing:-.01em;color:var(--ink);opacity:.85;margin:14px 0 18px;text-wrap:balance}
+[lang=ar] .hl2{letter-spacing:0;line-height:1.5}
+.hero .lead strong{font-weight:700;color:inherit}
+.hero .lead{text-wrap:pretty}
+.hero:not(.hv) h1{font-size:clamp(38px,5.2vw,72px);line-height:1.04}
+[lang=ar] .hero:not(.hv) h1{font-size:clamp(38px,5.4vw,76px);line-height:1.2}
+.hero .lead strong{white-space:nowrap}
+@media(max-width:600px){.hero:not(.hv) h1{font-size:clamp(38px,11.4vw,50px)}[lang=ar] .hero:not(.hv) h1{font-size:clamp(38px,11.4vw,50px)}.hero .lead strong{white-space:normal}}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
@@ -311,7 +322,7 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 <div class="end"><a class="lang" href="../../en/contact/" hreflang="en" lang="en">English</a><a class="btn primary sm" href="../contact/">ابدأ مشروعك</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
 <div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">ابدأ مشروعك</a></div></header>
 <main>
-<section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>تواصل معنا</p><h1 class="reveal">احكيلنا عن مشروعك.</h1><p class="lead reveal">اكتب نشاطك واللي عايز تصلحه. بنرد عليك بأسئلة محددة وخطوة واضحة، مش عرض عام.</p></div></section>
+<section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>تواصل معنا</p><h1 class="reveal">احكيلنا عن مشروعك.</h1><p class="lead reveal">اكتب نشاطك واللي عايز تصلحه. بنرد عليك على واتساب أو الإيميل.</p></div></section>
 <section class="sec"><div class="wrap"><div class="cgrid"><form class="form reveal" id="cf" action="https://api.web3forms.com/submit" method="post" data-ok="شكراً. وصلتنا رسالتك وهنرد قريب." data-fb="هنفتحلك واتساب عشان تبعت الرسالة من هناك." data-wa="https://wa.me/201098971853">
 <input type="hidden" name="access_key" value="W3F_KEY_MISSING"><input type="hidden" name="subject" value="Reviv website: new message"><input type="hidden" name="from_name" value="Reviv website (ar)"><input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
 <label>اسمك<input name="name" required autocomplete="name"></label>
@@ -320,10 +331,10 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 <label>محتاج إيه؟<select name="topic"><option>برمجيات أو SaaS</option><option>أتمتة بالذكاء الاصطناعي</option><option>موقع أو متجر</option><option>SEO</option><option>استضافة</option><option>حاجة تانية</option></select></label>
 <label class="full">احكيلنا<textarea name="message" rows="5" required></textarea></label>
 <button class="btn primary lg" type="submit">ابعت الرسالة <span aria-hidden="true">←</span></button><p class="note" role="status"></p></form>
-<aside class="cside-wrap reveal"><p class="sub">بتفضل واتساب؟ هو أسرع طريق توصلنا بيه.</p><a class="btn primary lg" href="https://wa.me/201098971853">كلمنا على واتساب <span aria-hidden="true">←</span></a><div class="cside"><span>واتساب</span><a href="https://wa.me/201098971853">‎+20 10 9897 1853‎</a></div><div class="cside"><span>الإيميل</span><a href="mailto:support@revivsolutions.com">support@revivsolutions.com</a></div><div class="cside"><span>المكان</span><b>الإسكندرية، مصر</b></div></aside></div></div></section>
+<aside class="cside-wrap reveal"><p class="sub">بتفضل واتساب؟ هو أسرع طريق توصلنا بيه.</p><a class="btn primary lg" href="https://wa.me/201098971853">كلمنا على واتساب <span aria-hidden="true">←</span></a><div class="cside"><span>واتساب</span><a href="https://wa.me/201098971853">‎+20 10 9897 1853‎</a></div><div class="cside"><span>الإيميل</span><a href="mailto:salemashraf2002@gmail.com">salemashraf2002@gmail.com</a></div><div class="cside"><span>المكان</span><b>الإسكندرية، مصر</b></div></aside></div></div></section>
 
 </main>
-<footer><div class="wrap foot"><div class="fbrand"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>ريفيف</strong><small>SOLUTIONS</small></span></a><p>شركة برمجيات مصرية في الإسكندرية. برمجيات، أتمتة بالذكاء الاصطناعي، مواقع واستضافة.</p></div><div><h5>الشركة</h5><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a></div><div><h5>المنتجات</h5><a href="https://sakndesk.com">سكن ديسك</a><a href="../products/">تقويم</a><a href="../products/">أفراد</a><a href="../products/">جامد</a><a href="../products/">ريفيف ERP</a></div><div><h5>تواصل</h5><a href="https://wa.me/201098971853">WhatsApp +20 10 9897 1853</a><a href="mailto:support@revivsolutions.com">support@revivsolutions.com</a><span>الإسكندرية، مصر</span></div></div><div class="wrap copy"><span>© 2026 ريفيف سوليوشنز</span><a href="../../en/contact/" hreflang="en">English</a></div></footer>
+<footer><div class="wrap foot"><div class="fbrand"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>ريفيف</strong><small>SOLUTIONS</small></span></a><p>شركة برمجيات في الإسكندرية، مصر. برمجيات وأتمتة بالذكاء الاصطناعي ومواقع واستضافة.</p></div><div><h5>الشركة</h5><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a></div><div><h5>المنتجات</h5><a href="https://sakndesk.com">سكن ديسك</a><a href="../products/">تقويم</a><a href="../products/">أفراد</a><a href="../products/">جامد</a><a href="../products/">ريفيف ERP</a></div><div><h5>تواصل</h5><a href="https://wa.me/201098971853">WhatsApp +20 10 9897 1853</a><a href="mailto:salemashraf2002@gmail.com">salemashraf2002@gmail.com</a><span>الإسكندرية، مصر</span></div></div><div class="wrap copy"><span>© 2026 ريفيف سوليوشنز</span><a href="../../en/contact/" hreflang="en">English</a></div></footer>
 <script>(function(){
 var d=document,r=d.documentElement;
 var shot=/[?&]shot/.test(location.search);if(shot)r.classList.add('shot');
