@@ -209,6 +209,101 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}h1 em::after{transform:scaleX(1)}html{scroll-behavior:auto}}
 
 .shot *,.shot *::before,.shot *::after{transition:none!important;animation-duration:0s!important;animation-delay:0s!important}.shot .reveal{opacity:1;transform:none}.shot h1 em::after{transform:scaleX(1)}.shot .track{animation:none!important}
+/* inner pages */
+.phero{position:relative;padding:150px 0 70px;overflow:hidden;border-bottom:1px solid var(--line)}
+.phero h1{font-size:clamp(38px,6.2vw,76px);max-width:16ch;margin:14px 0 20px}
+[lang=ar] .phero h1{max-width:20ch}
+.phero .lead{max-width:60ch}
+.top .nav a.on{color:var(--ink)}
+.dl{display:grid;gap:0}
+.dli{display:grid;grid-template-columns:70px 1.2fr 1fr;gap:28px;padding:36px 0;border-top:1px solid var(--line);align-items:start}
+.dli:last-child{border-bottom:1px solid var(--line)}
+.dli .n{font:600 15px 'Space Grotesk';color:var(--a);padding-top:8px}
+.dli h3{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+.dli p{color:var(--mut);max-width:52ch}
+.chk{display:grid;gap:10px}
+.chk li{position:relative;padding-inline-start:26px;color:var(--ink);font-size:16px}
+.chk li:before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--a)}
+.steps2 .dli{grid-template-columns:70px 1fr}
+.prods{display:grid;gap:20px}
+.prod{display:grid;grid-template-columns:64px 1fr;gap:26px;padding:30px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.prod h3{font-size:30px;margin-bottom:8px}
+.prod .big{color:var(--ink);margin-bottom:16px}
+.prod .chk{margin-bottom:20px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.h2s{font-size:clamp(28px,4vw,44px);margin:80px 0 24px}
+.faq{display:grid;gap:12px;max-width:820px}
+.faq details{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:0 22px}
+.faq summary{cursor:pointer;padding:20px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--a);font-size:24px;line-height:1}
+.faq details[open] summary:after{content:"−"}
+.faq p{color:var(--mut);padding-bottom:20px}
+.cgrid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:32px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.form label{display:grid;gap:8px;font-size:14px;color:var(--mut)}
+.form .full,.form button,.form .note{grid-column:1/-1}
+.form input,.form select,.form textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;width:100%;outline:none;transition:border-color .2s}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--a)}
+.form textarea{resize:vertical;min-height:130px}
+.hp{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;clip:rect(0 0 0 0)}
+.note{min-height:1.5em;color:var(--a2);font-size:15px}
+.cside-wrap{display:grid;gap:22px}
+.cside{display:grid;gap:4px;padding-top:18px;border-top:1px solid var(--line)}
+.cside span{font-size:13px;color:var(--mut);letter-spacing:.08em;text-transform:uppercase}
+.cside a,.cside b{font:600 20px 'Space Grotesk','IBM Plex Sans Arabic';letter-spacing:0}
+.inner .cta-sec{position:relative}
+@media(max-width:860px){.dli{grid-template-columns:1fr;gap:14px;padding:28px 0}.dli .n{padding:0}.steps2 .dli{grid-template-columns:1fr}.cgrid{grid-template-columns:1fr;gap:32px}.form{grid-template-columns:1fr;padding:22px}.prod{grid-template-columns:1fr;padding:24px}.phero{padding:120px 0 50px}}
+/* hero variants */
+.hv{min-height:auto;padding:130px 0 0}
+.hv-in{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding-bottom:70px}
+.hv h1{font-size:clamp(38px,4.6vw,64px)}
+[lang=ar] .hv h1{font-size:clamp(36px,4.2vw,58px)}
+.hv .f-shot{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.hv .chrome{background:#1b1626}
+.hv .f-shot img{width:100%}
+.hb-vis{position:relative;perspective:1600px;padding-bottom:40px}
+.hb-main{transform:rotateY(-9deg) rotateX(3deg) rotateZ(1deg);transform-origin:50% 50%}
+[dir=rtl] .hb-main{transform:rotateY(9deg) rotateX(3deg) rotateZ(-1deg)}
+.hb-card{position:absolute;inset-inline-start:-22px;bottom:0;display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:0 24px 50px -20px #000}
+.hb-card b{display:block;font-size:15px}.hb-card span{font-size:13px;color:var(--mut)}
+.hb-kpi{position:absolute;inset-inline-end:-14px;top:-26px;width:58%;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 50px -20px #000;background:#fff}
+.hb-kpi img{width:100%}
+/* C */
+.hc-in{padding-bottom:60px;max-width:1000px}
+.hv-c h1{font-size:clamp(46px,8.4vw,116px);letter-spacing:-.045em;line-height:.98;margin:18px 0 24px}
+[lang=ar] .hv-c h1{font-size:clamp(42px,7.4vw,100px);line-height:1.2}
+.hv-c .lead{max-width:56ch}
+.proof{margin:34px 0 22px;color:var(--mut);font-size:15px;white-space:pre-wrap}
+.pstrip{display:flex;flex-wrap:wrap;gap:12px 28px;padding:20px 0 0;border-top:1px solid var(--line)}
+.pstrip li{display:flex;align-items:center;gap:10px;font:600 15px 'Space Grotesk','IBM Plex Sans Arabic'}
+.pstrip img{border-radius:9px}
+/* D */
+.hd-vis{max-width:520px;width:100%;justify-self:end}
+.slides{position:relative;aspect-ratio:16/10;background:#fff;overflow:hidden}
+.sl{position:absolute;inset:0;opacity:0;display:flex;align-items:flex-start;animation:slc 12s infinite}
+.sl img{width:100%}
+.sl b{position:absolute;inset-inline-start:12px;bottom:12px;background:rgba(13,10,19,.85);color:#fff;font:600 13px 'Space Grotesk','IBM Plex Sans Arabic';padding:6px 12px;border-radius:99px}
+.sl2{animation-delay:4s}.sl3{animation-delay:8s}
+@keyframes slc{0%{opacity:0}5%,31%{opacity:1}36%,100%{opacity:0}}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:18px}
+.dots i{width:28px;height:4px;border-radius:4px;background:var(--line);animation:dt 12s infinite}
+.dots .d2{animation-delay:4s}.dots .d3{animation-delay:8s}
+@keyframes dt{0%{background:var(--line)}5%,31%{background:var(--a)}36%,100%{background:var(--line)}}
+.shot .sl,.shot .dots i{animation:none}.shot .sl1{opacity:1}
+@media(prefers-reduced-motion:reduce){.sl,.dots i{animation:none}.sl1{opacity:1}}
+@media(max-width:900px){.hv-in{grid-template-columns:1fr;gap:34px}.hv{padding-top:110px}.hb-card{inset-inline-start:0;bottom:-6px}.hb-kpi{inset-inline-end:0;top:-18px}.hd-vis{justify-self:stretch;max-width:none}.hb-main{transform:none}}
+.hv.hv-b h1,.hv.hv-d h1{font-size:clamp(36px,4.3vw,60px)}
+[lang=ar] .hv.hv-b h1,[lang=ar] .hv.hv-d h1{font-size:clamp(34px,4vw,54px)}
+.hv.hv-b .lead,.hv.hv-d .lead{font-size:18px;max-width:46ch}
+.hb-vis{padding:30px 0 40px}
+.hb-kpi{inset-inline-end:0;top:0;width:52%}
+.hb-card{inset-inline-start:-10px}
+.hv-c .hc-in{max-width:1100px}
+.hv.hv-c h1{font-size:clamp(44px,7vw,92px)}
+[lang=ar] .hv.hv-c h1{font-size:clamp(40px,6.2vw,84px)}
+.hv-c h1 span,.hv-c h1 em{display:inline}
+.sl img,.slides img{width:100%;height:100%;object-fit:cover;object-position:top}
+@media(max-width:900px){.hv.hv-c h1{font-size:clamp(38px,11vw,60px)}.hb-vis{padding-top:34px}}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Reviv Solutions", "url": "https://revivsoft.com", "logo": "https://revivsoft.com/assets/reviv-icon.svg", "address": {"@type": "PostalAddress", "addressLocality": "Alexandria", "addressCountry": "EG"}, "telephone": "+201098971853"}</script>
 </head>
@@ -229,6 +324,7 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 </div>
 <div class="ticker" aria-hidden="true"><div class="track"><span>برمجيات وSaaS</span><i></i><span>أتمتة بالذكاء الاصطناعي</span><i></i><span>مواقع إلكترونية</span><i></i><span>ووردبريس</span><i></i><span>شوبيفاي</span><i></i><span>تحسين محركات البحث</span><i></i><span>استضافة المواقع</span><i></i><span>تصميم الواجهات</span><i></i><span>برمجيات وSaaS</span><i></i><span>أتمتة بالذكاء الاصطناعي</span><i></i><span>مواقع إلكترونية</span><i></i><span>ووردبريس</span><i></i><span>شوبيفاي</span><i></i><span>تحسين محركات البحث</span><i></i><span>استضافة المواقع</span><i></i><span>تصميم الواجهات</span><i></i></div></div>
 </section>
+
 <section class="stats"><div class="wrap stats-in"><div class="stat reveal"><b>5</b><span>منتجات بنيناها وبنشغّلها</span></div><div class="stat reveal"><b>2</b><span>لغتين، عربي وإنجليزي</span></div><div class="stat reveal"><b>3</b><span>باقات استضافة بالجنيه</span></div><div class="stat reveal"><b>1</b><span>فريق في مدينة واحدة: الإسكندرية</span></div></div></section>
 <section id="services" class="sec"><div class="wrap"><p class="label">بنعمل إيه</p><h2>ست خدمات، متعملة صح.</h2><p class="sub">اختار واحدة أو اجمع أكتر من خدمة. كل مشروع بيبدأ بمشكلة واضحة واحدة.</p>
 <ol class="svcs"><li class="svc reveal"><span class="n">01</span><h3>برمجيات وأنظمة SaaS</h3><p>أنظمة مخصصة ومنتجات اشتراك، من CRM وERP للحجوزات والموارد البشرية. بالعربي والإنجليزي وجاهزة لعدة شركات.</p><span class="arr" aria-hidden="true">↖</span></li><li class="svc reveal"><span class="n">02</span><h3>أتمتة بالذكاء الاصطناعي</h3><p>شات بوت وتدفقات واتساب وأتمتة للشغل الداخلي. بنبدأ بمهمة واحدة نقدر نقيسها، وبعدين نربطها بأدواتك.</p><span class="arr" aria-hidden="true">↖</span></li><li class="svc reveal"><span class="n">03</span><h3>مواقع ووردبريس وشوبيفاي</h3><p>مواقع شركات ومتاجر تشرح نشاطك وتوصّل الزائر للخطوة الجاية. وفريقك يقدر يعدّل فيها بنفسه.</p><span class="arr" aria-hidden="true">↖</span></li><li class="svc reveal"><span class="n">04</span><h3>تحسين محركات البحث</h3><p>إصلاحات تقنية ومحتوى مفيد بروابط عربية وإنجليزية منفصلة. من غير وعود بترتيب مضمون.</p><span class="arr" aria-hidden="true">↖</span></li><li class="svc reveal"><span class="n">05</span><h3>استضافة المواقع</h3><p>استضافة مُدارة بنسخ احتياطي يومي في الباقات الأعلى، وSSL، وبوابة عميل فيها روابط الـcPanel والبريد.</p><span class="arr" aria-hidden="true">↖</span></li><li class="svc reveal"><span class="n">06</span><h3>تصميم تجربة وواجهة المستخدم</h3><p>واجهات تراجعها قبل ما نبني. واضحة وسريعة على الموبايل ومتسقة مع هويتك.</p><span class="arr" aria-hidden="true">↖</span></li></ol></div></section>
@@ -257,5 +353,10 @@ dr.addEventListener('click',function(e){if(e.target.tagName==='A'){dr.hidden=tru
 var m=d.querySelector('.mark');
 if(m&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&matchMedia('(pointer:fine)').matches){addEventListener('pointermove',function(e){var x=(e.clientX/innerWidth-.5)*14,y=(e.clientY/innerHeight-.5)*14;m.style.transform='translate('+x+'px,'+y+'px)'},{passive:true})}
 })();
+(function(){var f=document.getElementById('cf');if(!f)return;var n=f.querySelector('.note');
+f.addEventListener('submit',function(e){e.preventDefault();var k=f.access_key.value;var fd=new FormData(f);
+function wa(){var m=(fd.get('name')||'')+' / '+(fd.get('topic')||'')+'\n'+(fd.get('message')||'');n.textContent=f.dataset.fb;setTimeout(function(){location.href=f.dataset.wa+'?text='+encodeURIComponent(m)},900)}
+if(k==='W3F_KEY_MISSING'){wa();return}
+fetch(f.action,{method:'POST',body:fd,headers:{Accept:'application/json'}}).then(function(r){return r.json()}).then(function(j){if(j.success){f.reset();n.textContent=f.dataset.ok}else wa()}).catch(wa)})})();
 </script>
 </body></html>
