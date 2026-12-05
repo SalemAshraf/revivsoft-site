@@ -357,14 +357,23 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 .browser picture,.browser img{display:block;width:100%}
 .browser img{height:auto}
 @media(max-width:640px){.showcase{padding:2px 0 56px}.browser{border-radius:16px}.bbar{padding:11px 14px;gap:8px}.bbar .dots i{width:9px;height:9px}.bbar .url{margin-inline-start:14px;font-size:12px}}
+/* centred glow behind the hero text block */
+.hv-m .glow{inset-inline-end:auto;left:50%;top:40px;transform:translateX(-50%);width:min(980px,120vw);height:760px;background:radial-gradient(closest-side,rgba(255,90,54,.20),rgba(255,90,54,.06) 62%,transparent)}
+/* secondary CTA fits its text */
+.hm-cta .btn.primary{min-width:300px}
+.hm-cta .btn.ghost{min-width:0;padding-inline:26px}
+@media(max-width:640px){
+ .hm-cta .btn.primary{width:100%}
+ .hm-cta .btn.ghost{width:auto}
+}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
 <div class="progress" aria-hidden="true"></div>
 <header class="top"><div class="wrap bar"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>ريفيف</strong><small>SOLUTIONS</small></span></a>
 <nav class="nav" aria-label="Main"><a href="../services/">الخدمات</a><a href="../products/" class=on>المنتجات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../contact/">تواصل معنا</a></nav>
-<div class="end"><a class="lang" href="../../en/products/" hreflang="en" lang="en">English</a><a class="btn primary sm" href="../contact/">ابدأ مشروعك</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
-<div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/" class=on>المنتجات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">ابدأ مشروعك</a></div></header>
+<div class="end"><a class="lang" href="../../en/products/" hreflang="en" lang="en">English</a><a class="btn primary sm" href="../contact/">احجز أوديت مجاني 15 دقيقة</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
+<div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/" class=on>المنتجات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">احجز أوديت مجاني 15 دقيقة</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>المنتجات</p><h1 class="reveal">أنظمة بنيناها بإيدينا.</h1><p class="lead reveal">خمسة منتجات بنيناها لقطاعات مختلفة.</p></div></section>
 <section class="sec"><div class="wrap"><div class="prods"><article class="prod reveal"><img src="../../assets/sakn-icon.svg" alt="" width="64" height="64"><div><h3>سكن ديسك</h3><p class="big">CRM للعقارات. عملاء ووحدات وصفقات وعقود إيجار.</p><ul class="chk"><li>لوحة عملاء حسب المرحلة</li><li>المشروعات والوحدات</li><li>تقويم المتابعات</li><li>الإيجارات والتقارير</li><li>عربي وإنجليزي</li></ul><a class="link" href="https://sakndesk.com" rel="noopener">زور سكن ديسك <span aria-hidden="true">←</span></a></div></article><article class="prod reveal"><img src="../../assets/taqwim-icon.svg" alt="" width="64" height="64"><div><h3>تقويم</h3><p class="big">نظام إدارة عيادات الأسنان.</p><ul class="chk"><li>ملفات المرضى والمواعيد</li><li>خطط العلاج وخريطة الأسنان</li><li>الفواتير والتقارير</li></ul><a class="link" href="https://wa.me/201098971853?text=تقويم">اسأل عن المنتج ده <span aria-hidden="true">←</span></a></div></article><article class="prod reveal"><img src="../../assets/afrad-icon.svg" alt="" width="64" height="64"><div><h3>أفراد</h3><p class="big">إدارة الموارد البشرية.</p><ul class="chk"><li>ملفات الموظفين</li><li>الحضور</li><li>أرصدة الإجازات والموافقات</li></ul><a class="link" href="https://wa.me/201098971853?text=أفراد">اسأل عن المنتج ده <span aria-hidden="true">←</span></a></div></article><article class="prod reveal"><img src="../../assets/gamed-icon.svg" alt="" width="64" height="64"><div><h3>جامد</h3><p class="big">إدارة الجيم.</p><ul class="chk"><li>الأعضاء والباقات</li><li>دخول بكارت QR</li><li>تقارير بنطاق تاريخ</li></ul><a class="link" href="https://wa.me/201098971853?text=جامد">اسأل عن المنتج ده <span aria-hidden="true">←</span></a></div></article><article class="prod reveal"><img src="../../assets/reviv-erp-icon.svg" alt="" width="64" height="64"><div><h3>ريفيف ERP</h3><p class="big">ERP للشركات.</p><ul class="chk"><li>المحاسبة والمبيعات</li><li>المشتريات</li><li>مخزون متعدد المخازن</li></ul><a class="link" href="https://wa.me/201098971853?text=ريفيف ERP">اسأل عن المنتج ده <span aria-hidden="true">←</span></a></div></article></div></div></section>

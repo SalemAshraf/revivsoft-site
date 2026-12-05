@@ -357,14 +357,23 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 .browser picture,.browser img{display:block;width:100%}
 .browser img{height:auto}
 @media(max-width:640px){.showcase{padding:2px 0 56px}.browser{border-radius:16px}.bbar{padding:11px 14px;gap:8px}.bbar .dots i{width:9px;height:9px}.bbar .url{margin-inline-start:14px;font-size:12px}}
+/* centred glow behind the hero text block */
+.hv-m .glow{inset-inline-end:auto;left:50%;top:40px;transform:translateX(-50%);width:min(980px,120vw);height:760px;background:radial-gradient(closest-side,rgba(255,90,54,.20),rgba(255,90,54,.06) 62%,transparent)}
+/* secondary CTA fits its text */
+.hm-cta .btn.primary{min-width:300px}
+.hm-cta .btn.ghost{min-width:0;padding-inline:26px}
+@media(max-width:640px){
+ .hm-cta .btn.primary{width:100%}
+ .hm-cta .btn.ghost{width:auto}
+}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
 <div class="progress" aria-hidden="true"></div>
 <header class="top"><div class="wrap bar"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>reviv</strong><small>SOLUTIONS</small></span></a>
 <nav class="nav" aria-label="Main"><a href="../services/">Services</a><a href="../products/">Products</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../contact/">Contact</a></nav>
-<div class="end"><a class="lang" href="../../ar/contact/" hreflang="ar" lang="ar">العربية</a><a class="btn primary sm" href="../contact/">Start a project</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
-<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Start a project</a></div></header>
+<div class="end"><a class="lang" href="../../ar/contact/" hreflang="ar" lang="ar">العربية</a><a class="btn primary sm" href="../contact/">Book a free 15-min Audit</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
+<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Book a free 15-min Audit</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>Contact</p><h1 class="reveal">Tell us about your project.</h1><p class="lead reveal">Describe your business and what you want to fix. We reply on WhatsApp or email.</p></div></section>
 <section class="sec"><div class="wrap"><div class="cgrid"><form class="form reveal" id="cf" action="https://api.web3forms.com/submit" method="post" data-ok="Thanks. We got your message and will reply soon." data-fb="Opening WhatsApp so you can send it there." data-wa="https://wa.me/201098971853">
