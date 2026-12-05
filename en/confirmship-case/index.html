@@ -414,14 +414,24 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 .pchip img{display:block;width:auto;height:auto;max-width:100%;max-height:64px}
 @media(max-width:640px){.pchip{height:80px;padding:0 12px;border-radius:16px}.pchip img{max-height:52px}}
 .pp{color:var(--mut);font-size:17px;line-height:1.75;max-width:74ch}
+
+/* insights */
+.acards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.acard{position:relative;display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 26px 34px;text-decoration:none;transition:border-color .25s,transform .25s}
+.acard:hover{border-color:rgba(255,255,255,.22);transform:translateY(-3px)}
+.acard h3{font-size:21px;line-height:1.3;margin-bottom:10px}
+.acard p{color:var(--mut);font-size:15.5px;line-height:1.6}
+.acard .arr{position:absolute;inset-inline-end:24px;bottom:20px;color:var(--mut);font-size:20px}
+@media(max-width:860px){.acards{grid-template-columns:1fr}}
+@media (min-width:981px) and (max-width:1240px){.nav{gap:14px;font-size:13.5px}.nav a{white-space:nowrap}.top .btn.sm{display:none}}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
 <div class="progress" aria-hidden="true"></div>
 <header class="top"><div class="wrap bar"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>reviv</strong><small>SOLUTIONS</small></span></a>
-<nav class="nav" aria-label="Main"><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a></nav>
+<nav class="nav" aria-label="Main"><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a></nav>
 <div class="end"><a class="lang" href="../../ar/confirmship-case/" hreflang="ar" lang="ar">العربية</a><a class="btn primary sm" href="../contact/">Book a free 15-min Audit</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
-<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Book a free 15-min Audit</a></div></header>
+<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Book a free 15-min Audit</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>ConfirmShip</p><h1 class="reveal">A store stopped confirming cash-on-delivery orders by hand and let WhatsApp do it.</h1><p class="lead reveal">Cash-on-delivery orders only become real when someone confirms them. ConfirmShip sends that message, reads the answer and updates the store, so nobody types the same confirmation fifty times a day.</p></div></section>
 <section class="sec"><div class="wrap"><ol class="dl"><li class="dli reveal"><span class="n">01</span><div><h3>The situation</h3><p>Every COD order needed a WhatsApp message from a person, and the order status in the store was updated by hand afterwards. Unconfirmed orders shipped and came back.</p></div><span></span></li><li class="dli reveal"><span class="n">02</span><div><h3>What we built</h3><p>A WhatsApp confirmation sent on every new order, the customer reply captured and written back to the order, shipping updates on the same thread, abandoned checkout recovery, and message templates with reminders.</p></div><span></span></li><li class="dli reveal"><span class="n">03</span><div><h3>What changed</h3><p>Confirmation happens without anyone typing. The order status in Shopify or WooCommerce reflects the customer answer, so the packing list is built from confirmed orders only.</p></div><span></span></li><li class="dli reveal"><span class="n">04</span><div><h3>What it runs on</h3><p>The WhatsApp Business Platform for messaging, with connectors for Shopify and WooCommerce tested end to end on a live store. Live at confirmship.sakndesk.com.</p></div><span></span></li></ol></div></section>
