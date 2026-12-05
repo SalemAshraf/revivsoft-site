@@ -437,8 +437,8 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 <div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">احجز أوديت مجاني 15 دقيقة</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>تواصل معنا</p><h1 class="reveal">احكيلنا عن مشروعك.</h1><p class="lead reveal">اكتب نشاطك واللي عايز تصلحه. بنرد عليك على واتساب أو الإيميل.</p></div></section>
-<section class="sec"><div class="wrap"><div class="cgrid"><form class="form reveal" id="cf" action="https://api.web3forms.com/submit" method="post" data-ok="شكراً. وصلتنا رسالتك وهنرد قريب." data-fb="هنفتحلك واتساب عشان تبعت الرسالة من هناك." data-wa="https://wa.me/201098971853">
-<input type="hidden" name="access_key" value="W3F_KEY_MISSING"><input type="hidden" name="subject" value="Reviv website: new message"><input type="hidden" name="from_name" value="Reviv website (ar)"><input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+<section class="sec"><div class="wrap"><div class="cgrid"><form class="form reveal" id="cf" action="/send.php" method="post" data-ok="شكراً. وصلتنا رسالتك وهنرد قريب." data-fb="هنفتحلك واتساب عشان تبعت الرسالة من هناك." data-wa="https://wa.me/201098971853">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
 <label>اسمك<input name="name" required autocomplete="name"></label>
 <label>الإيميل<input name="email" type="email" required autocomplete="email"></label>
 <label>رقم الموبايل أو واتساب<input name="phone" type="tel" autocomplete="tel"></label>
@@ -467,9 +467,8 @@ var m=d.querySelector('.mark');
 if(m&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&matchMedia('(pointer:fine)').matches){addEventListener('pointermove',function(e){var x=(e.clientX/innerWidth-.5)*14,y=(e.clientY/innerHeight-.5)*14;m.style.transform='translate('+x+'px,'+y+'px)'},{passive:true})}
 })();
 (function(){var f=document.getElementById('cf');if(!f)return;var n=f.querySelector('.note');
-f.addEventListener('submit',function(e){e.preventDefault();var k=f.access_key.value;var fd=new FormData(f);
+f.addEventListener('submit',function(e){e.preventDefault();var fd=new FormData(f);
 function wa(){var m=(fd.get('name')||'')+' / '+(fd.get('topic')||'')+'\n'+(fd.get('message')||'');n.textContent=f.dataset.fb;setTimeout(function(){location.href=f.dataset.wa+'?text='+encodeURIComponent(m)},900)}
-if(k==='W3F_KEY_MISSING'){wa();return}
 fetch(f.action,{method:'POST',body:fd,headers:{Accept:'application/json'}}).then(function(r){return r.json()}).then(function(j){if(j.success){f.reset();n.textContent=f.dataset.ok}else wa()}).catch(wa)})})();
 </script>
 </body></html>
