@@ -1,6 +1,0 @@
----
-deployment:
-  tasks:
-    - export DEPLOYPATH=/home/revivsoft/public_html/
-    - /bin/cp -Rf assets en ar $DEPLOYPATH
-    - /bin/cp -f index.html robots.txt sitemap.xml send.php $DEPLOYPATH
