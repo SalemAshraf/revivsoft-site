@@ -427,14 +427,40 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 
 @media (min-width:981px){html[dir="rtl"] .nav{gap:17px;font-size:13.5px}}
 @media (min-width:981px) and (max-width:1240px){html[dir="rtl"] .nav{gap:11px;font-size:12.5px}}
+
+/* branding page */
+.br-boards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:60px}
+.br-board{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-board img{width:100%;height:auto;display:block}
+.br-board figcaption{padding:18px 22px 22px}
+.br-board h3{font-size:22px;margin-bottom:6px}
+.br-board p{color:var(--mut);font-size:15px;line-height:1.55}
+.br-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.br-card{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:22px}
+.br-tile{height:132px;border-radius:14px;display:flex;align-items:center;justify-content:center;padding:22px;margin-bottom:18px}
+.br-tile img.sq{max-height:52px;max-width:52px}
+.br-tile img.wide{max-height:34px;max-width:100%}
+.br-card h3{font-size:20px;margin-bottom:6px}
+.br-card p{color:var(--mut);font-size:15px;line-height:1.55}
+@media(max-width:860px){.br-boards{grid-template-columns:1fr;gap:18px;margin-bottom:40px}.br-grid{grid-template-columns:1fr 1fr;gap:14px}.br-tile{height:104px;padding:16px}.br-card{padding:16px}}
+@media(max-width:520px){.br-grid{grid-template-columns:1fr}}
+
+/* home branding section */
+.br-home{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.br-hcard{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-hcard img{width:100%;height:340px;object-fit:cover;object-position:top center;display:block}
+.br-hcard figcaption{padding:16px 18px 18px}
+.br-hcard h3{font-size:20px;margin-bottom:4px}
+.br-hcard p{color:var(--mut);font-size:15px;line-height:1.5}
+@media(max-width:860px){.br-home{grid-template-columns:1fr;gap:14px}.br-hcard img{height:250px}}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
 <div class="progress" aria-hidden="true"></div>
 <header class="top"><div class="wrap bar"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>ريفيف</strong><small>SOLUTIONS</small></span></a>
-<nav class="nav" aria-label="Main"><a href="../services/">الخدمات</a><a href="../products/" class=on>المنتجات</a><a href="../work/">أعمالنا</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a></nav>
+<nav class="nav" aria-label="Main"><a href="../services/">الخدمات</a><a href="../products/" class=on>المنتجات</a><a href="../work/">أعمالنا</a><a href="../#branding">الهوية</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a></nav>
 <div class="end"><a class="lang" href="../../en/products/" hreflang="en" lang="en">English</a><a class="btn primary sm" href="../contact/">احجز أوديت مجاني 15 دقيقة</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
-<div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/" class=on>المنتجات</a><a href="../work/">أعمالنا</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">احجز أوديت مجاني 15 دقيقة</a></div></header>
+<div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/" class=on>المنتجات</a><a href="../work/">أعمالنا</a><a href="../#branding">الهوية</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">احجز أوديت مجاني 15 دقيقة</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>المنتجات</p><h1 class="reveal">أنظمة بنيناها بإيدينا.</h1><p class="lead reveal">خمسة منتجات بنيناها لقطاعات مختلفة.</p></div></section>
 <section class="sec"><div class="wrap"><div class="prods"><article class="prod reveal"><img src="../../assets/sakn-icon.svg" alt="" width="64" height="64"><div><h3>سكن ديسك</h3><p class="big">CRM للعقارات. عملاء ووحدات وصفقات وعقود إيجار.</p><ul class="chk"><li>لوحة عملاء حسب المرحلة</li><li>المشروعات والوحدات</li><li>تقويم المتابعات</li><li>الإيجارات والتقارير</li><li>عربي وإنجليزي</li></ul><a class="link" href="https://sakndesk.com" rel="noopener">زور سكن ديسك <span aria-hidden="true">←</span></a><a class="link" href="../sakn-desk/">صفحة المنتج <span aria-hidden="true">←</span></a></div></article><article class="prod reveal"><img src="../../assets/tibops-icon.svg" alt="" width="64" height="64"><div><h3>طب أوبس</h3><p class="big">إدارة العيادات.</p><ul class="chk"><li>ملفات المرضى والمواعيد</li><li>زيارات وروشتات ونماذج طبية</li><li>الفواتير والمخزون</li></ul><a class="link" href="https://clinic.sakndesk.com" rel="noopener">زور طب أوبس <span aria-hidden="true">←</span></a><a class="link" href="../tibops/">صفحة المنتج <span aria-hidden="true">←</span></a></div></article><article class="prod reveal"><img src="../../assets/afrad-icon.png" alt="" width="64" height="64"><div><h3>أفراد</h3><p class="big">إدارة الموارد البشرية.</p><ul class="chk"><li>ملفات الموظفين</li><li>الحضور</li><li>أرصدة الإجازات والموافقات</li></ul><a class="link" href="https://afrad.sakndesk.com" rel="noopener">زور أفراد <span aria-hidden="true">←</span></a><a class="link" href="../afrad/">صفحة المنتج <span aria-hidden="true">←</span></a></div></article><article class="prod reveal"><img src="../../assets/gamedesk-icon.png" alt="" width="64" height="64"><div><h3>GameDesk</h3><p class="big">إدارة كافيهات البلايستيشن.</p><ul class="chk"><li>الأجهزة والجلسات بالدقيقة</li><li>بيع البار والمخزون</li><li>الورديات ودرج النقدية</li></ul><a class="link" href="https://gamedesk.sakndesk.com" rel="noopener">زور GameDesk <span aria-hidden="true">←</span></a><a class="link" href="../gamedesk/">صفحة المنتج <span aria-hidden="true">←</span></a></div></article><article class="prod reveal"><img src="../../assets/confirmship-icon.svg" alt="" width="64" height="64"><div><h3>ConfirmShip</h3><p class="big">تأكيد طلبات واتساب.</p><ul class="chk"><li>تأكيد طلبات الدفع عند الاستلام على واتساب</li><li>تحديثات الشحن واسترجاع السلات المتروكة</li><li>شوبيفاي وووكومرس</li></ul><a class="link" href="https://confirmship.sakndesk.com" rel="noopener">زور ConfirmShip <span aria-hidden="true">←</span></a><a class="link" href="../confirmship/">صفحة المنتج <span aria-hidden="true">←</span></a></div></article></div></div></section>

@@ -427,14 +427,40 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 
 @media (min-width:981px){html[dir="rtl"] .nav{gap:17px;font-size:13.5px}}
 @media (min-width:981px) and (max-width:1240px){html[dir="rtl"] .nav{gap:11px;font-size:12.5px}}
+
+/* branding page */
+.br-boards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:60px}
+.br-board{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-board img{width:100%;height:auto;display:block}
+.br-board figcaption{padding:18px 22px 22px}
+.br-board h3{font-size:22px;margin-bottom:6px}
+.br-board p{color:var(--mut);font-size:15px;line-height:1.55}
+.br-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.br-card{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:22px}
+.br-tile{height:132px;border-radius:14px;display:flex;align-items:center;justify-content:center;padding:22px;margin-bottom:18px}
+.br-tile img.sq{max-height:52px;max-width:52px}
+.br-tile img.wide{max-height:34px;max-width:100%}
+.br-card h3{font-size:20px;margin-bottom:6px}
+.br-card p{color:var(--mut);font-size:15px;line-height:1.55}
+@media(max-width:860px){.br-boards{grid-template-columns:1fr;gap:18px;margin-bottom:40px}.br-grid{grid-template-columns:1fr 1fr;gap:14px}.br-tile{height:104px;padding:16px}.br-card{padding:16px}}
+@media(max-width:520px){.br-grid{grid-template-columns:1fr}}
+
+/* home branding section */
+.br-home{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.br-hcard{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-hcard img{width:100%;height:340px;object-fit:cover;object-position:top center;display:block}
+.br-hcard figcaption{padding:16px 18px 18px}
+.br-hcard h3{font-size:20px;margin-bottom:4px}
+.br-hcard p{color:var(--mut);font-size:15px;line-height:1.5}
+@media(max-width:860px){.br-home{grid-template-columns:1fr;gap:14px}.br-hcard img{height:250px}}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
 <div class="progress" aria-hidden="true"></div>
 <header class="top"><div class="wrap bar"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>ريفيف</strong><small>SOLUTIONS</small></span></a>
-<nav class="nav" aria-label="Main"><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a></nav>
+<nav class="nav" aria-label="Main"><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../#branding">الهوية</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a></nav>
 <div class="end"><a class="lang" href="../../en/real-estate-crm-checklist/" hreflang="en" lang="en">English</a><a class="btn primary sm" href="../contact/">احجز أوديت مجاني 15 دقيقة</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
-<div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">احجز أوديت مجاني 15 دقيقة</a></div></header>
+<div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../#branding">الهوية</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">احجز أوديت مجاني 15 دقيقة</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>اختيار CRM عقاري: 8 حاجات تفحصها قبل ما توقّع</p><h1 class="reveal">8 حاجات تفحصها قبل ما تشتري CRM عقاري.</h1><p class="lead reveal">أغلب قرارات الـCRM بتفشل في نفس النقط. دي الحاجات اللي تختبرها قبل ما تدفع، بالترتيب اللي بيوفر أكتر.</p></div></section>
 <section class="sec"><div class="wrap"><p class="lead2 reveal">الـCRM سهل يتعرض في ديمو وصعب تعيش معاه. الديمو بيوريك لوحة نضيفة فيها خمس عملاء، ومكتبك فيه أربعة آلاف جايين من بوابات وواتساب وزيارات، وموظفين الاتنين بيقولوا نفس المشتري بتاعهم. دي الفحوصات اللي بتفرّق بين الاتنين.</p><h2 class="h2s">1. العملاء بييجوا منين فعلًا؟</h2><p class="pp reveal">اكتب كل مصدر بتستخدمه النهارده: بوابات عقارية، فيسبوك، واتساب، التليفون، زيارات، ترشيحات. وبعدها اطلب من المورد يوريك كل واحد فيهم داخل النظام ومعاه مصدره. CRM بيفهم الإدخال اليدوي بس بيحوّل أقوى قناة عندك لإدخال بيانات.</p><h2 class="h2s">2. إتاحة الوحدة رقم واحد؟</h2><p class="pp reveal">اطلب تشوف وحدة بتتحجز، وبعدها بتتباع، وبعدها بترجع متاحة، وشوف تقرير الإتاحة بيقول إيه بعد كل خطوة. لو الإتاحة حقل بيعدله حد بإيده مش نتيجة الحجوزات، اتنين هيقولوا إجابتين مختلفين في نفس اليوم.</p><h2 class="h2s">3. بيمسك الإيجار زي البيع؟</h2><p class="pp reveal">لو بتدير إيجارات، العقد وتاريخ التجديد وجدول الدفعات لازم يكونوا على نفس سجل العميل اللي فيه البيع. جرّب عميل عنده الاتنين في نفس الوقت. الأنظمة اللي بتعتبر الإيجار موديول منفصل غالبًا معناها ملف عميل تاني.</p><h2 class="h2s">4. تقدر تحتفظ بأسماء مراحلك؟</h2><p class="pp reveal">فريقك بيبيع بمراحل فاهمها. لو النظام بيفرض خطه، أول شهر بيروح في خلاف على الصفقة في أنهي مرحلة. مراحل قابلة للتظبيط وتقارير بتمشي عليها مش مطلب غالي.</p><h2 class="h2s">5. بيحصل إيه لما موظف يمشي؟</h2><p class="pp reveal">أعد توزيع عميل في التجربة وشوف الملاحظات والمكالمات والتاريخ بينقلوا معاه، والمسؤول القديم فاضل ظاهر في السجل. CRM بيضيع التاريخ وقت إعادة التوزيع بيعلم الموظفين يحتفظوا بشيت خاص.</p><h2 class="h2s">6. عربي وإنجليزي على نفس السجل</h2><p class="pp reveal">لو جزء من الفريق بيشتغل بالعربي والإدارة بتقرا تقارير بالإنجليزي، جرّب الاتنين على سجل واحد. نظام بيغيّر اللغة لكل مستخدم مش لكل حقل بيطلع تقارير محدش يقدر يقراها.</p><h2 class="h2s">7. عملاؤك الحاليين ينقلوا؟</h2><p class="pp reveal">اطلب نقل حقيقي لعينة من شيتك إنت، مش ملف ديمو، وشوف بيعمل إيه في التكرار والأرقام الفاضية. أي حاجة مش متطابقة لازم تتسجل عشان حد يقرر، مش تترمي في الهدوء.</p><h2 class="h2s">8. الشهر التاني شكله إيه؟</h2><p class="pp reveal">الديمو هو الأسبوع الأول. اسأل الدعم شكله إيه في الشهر التاني، ومين بيرد، والتغيير بيكلف كام بعد الإطلاق. مهمة تظبيط قصيرة عادي؛ استشارة مفتوحة لأ.</p><div class="svclinks"><a class="link" href="../real-estate-crm/">CRM للعقارات <span aria-hidden="true">←</span></a><a class="link" href="../sakn-desk/">سكن ديسك <span aria-hidden="true">←</span></a></div></div></section>

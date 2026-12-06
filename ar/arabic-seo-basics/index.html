@@ -427,14 +427,40 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 
 @media (min-width:981px){html[dir="rtl"] .nav{gap:17px;font-size:13.5px}}
 @media (min-width:981px) and (max-width:1240px){html[dir="rtl"] .nav{gap:11px;font-size:12.5px}}
+
+/* branding page */
+.br-boards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:60px}
+.br-board{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-board img{width:100%;height:auto;display:block}
+.br-board figcaption{padding:18px 22px 22px}
+.br-board h3{font-size:22px;margin-bottom:6px}
+.br-board p{color:var(--mut);font-size:15px;line-height:1.55}
+.br-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.br-card{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:22px}
+.br-tile{height:132px;border-radius:14px;display:flex;align-items:center;justify-content:center;padding:22px;margin-bottom:18px}
+.br-tile img.sq{max-height:52px;max-width:52px}
+.br-tile img.wide{max-height:34px;max-width:100%}
+.br-card h3{font-size:20px;margin-bottom:6px}
+.br-card p{color:var(--mut);font-size:15px;line-height:1.55}
+@media(max-width:860px){.br-boards{grid-template-columns:1fr;gap:18px;margin-bottom:40px}.br-grid{grid-template-columns:1fr 1fr;gap:14px}.br-tile{height:104px;padding:16px}.br-card{padding:16px}}
+@media(max-width:520px){.br-grid{grid-template-columns:1fr}}
+
+/* home branding section */
+.br-home{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.br-hcard{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-hcard img{width:100%;height:340px;object-fit:cover;object-position:top center;display:block}
+.br-hcard figcaption{padding:16px 18px 18px}
+.br-hcard h3{font-size:20px;margin-bottom:4px}
+.br-hcard p{color:var(--mut);font-size:15px;line-height:1.5}
+@media(max-width:860px){.br-home{grid-template-columns:1fr;gap:14px}.br-hcard img{height:250px}}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
 <div class="progress" aria-hidden="true"></div>
 <header class="top"><div class="wrap bar"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>ريفيف</strong><small>SOLUTIONS</small></span></a>
-<nav class="nav" aria-label="Main"><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a></nav>
+<nav class="nav" aria-label="Main"><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../#branding">الهوية</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a></nav>
 <div class="end"><a class="lang" href="../../en/arabic-seo-basics/" hreflang="en" lang="en">English</a><a class="btn primary sm" href="../contact/">احجز أوديت مجاني 15 دقيقة</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
-<div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">احجز أوديت مجاني 15 دقيقة</a></div></header>
+<div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../#branding">الهوية</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">احجز أوديت مجاني 15 دقيقة</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>صفحاتك العربية مش بتترتب ليه</p><h1 class="reveal">صفحاتك العربية مش بتترتب ليه، والخمس إصلاحات اللي بتتقدم.</h1><p class="lead reveal">أغلب المواقع العربية مش بتتغلب على الكلمات. بتتغلب على الهيكل، وده بيتصلح في أسبوع.</p></div></section>
 <section class="sec"><div class="wrap"><p class="lead2 reveal">شغل البحث على موقع عربي عادة بيبدأ بقائمة كلمات وينتهي بتقرير محدش يقدر يتصرف بناءً عليه. في أغلب الفحوصات المشكلة قبل الكلام: محرك البحث مش عارف أنهي صفحة هي العربية، أو العربية ترجمة للإنجليزية.</p><h2 class="h2s">1. رابط لكل لغة، وقول مين مين</h2><p class="pp reveal">محتوى عربي وإنجليزي على نفس الرابط، بيتغير بكوكي أو زرار لغة، بيدي محرك البحث صفحة واحدة بلغتين. روابط منفصلة لكل لغة، مع hreflang بيشاوروا على بعض، هو الحل، وبيخلي التقارير ممكنة كمان.</p><h2 class="h2s">2. بطّل تترجم الصفحة</h2><p class="pp reveal">الصفحة المترجمة آليًا بتتقري كده لأي حد بيتكلم العربي، ومش بتنافس ولا لغة. الصفحة العربية المفروض تجاوب السؤال اللي الباحث العربي كتبه، بالكلمات اللي استخدمها، واللي غالبًا مش نفس السؤال الإنجليزي.</p><h2 class="h2s">3. صلّح الحاجات اللي بتخلي الصفحة بطيئة</h2><p class="pp reveal">صور مش مضغوطة، وخطوط بتتحمل بتلات أوزان محدش بيستخدمها، وسلايدر بيحمّل كل الشرائح مرة واحدة. على موبايل بشبكة موبايل، وده أغلب الترافيك العربي، دول بيكلفوا أكتر من أي اختيار كلمات.</p><h2 class="h2s">4. دي كل سؤال صفحته</h2><p class="pp reveal">صفحة واحدة بتعد ست خدمات مش بتترتب على ولا واحدة. صفحة لكل خدمة، بأسئلتها متجاوبة، بتدي كل بحث صفحة تستاهل المركز. عشان كده صفحات الخدمات شايلة قائمة مشاكلها وأسئلتها.</p><h2 class="h2s">5. خلّي الروابط الداخلية بتقول حاجة</h2><p class="pp reveal">روابط بتقول اقرأ أكتر مش بتقول لمحرك البحث حاجة. روابط بتسمّي الوجهة، من صفحة خدمة للمنتج اللي بيعملها وراجع، بتعمل شغلتين مرة واحدة: بتساعد القارئ وبتوصف العلاقة بين الصفحات.</p><h2 class="h2s">الترتيب اللي تصلح بيه</h2><p class="pp reveal">الأسبوع الأول: روابط منفصلة لكل لغة وhreflang، وخريطة موقع فيها الاتنين، وSearch Console على حسابك إنت عشان تشوف اللي اتفهرس. الأسبوع التاني: السرعة والصور. من الأسبوع التالت: صفحات ومحتوى، سؤال واحد لكل صفحة. البدء بالمحتوى على موقع مش بيتفهرس صح هو أشهر طريقة لضياع الفلوس في السيو العربي.</p><div class="svclinks"><a class="link" href="../seo-services/">تحسين محركات البحث <span aria-hidden="true">←</span></a><a class="link" href="../web-design/">تصميم المواقع <span aria-hidden="true">←</span></a></div></div></section>

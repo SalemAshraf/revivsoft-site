@@ -427,14 +427,40 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 
 @media (min-width:981px){html[dir="rtl"] .nav{gap:17px;font-size:13.5px}}
 @media (min-width:981px) and (max-width:1240px){html[dir="rtl"] .nav{gap:11px;font-size:12.5px}}
+
+/* branding page */
+.br-boards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:60px}
+.br-board{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-board img{width:100%;height:auto;display:block}
+.br-board figcaption{padding:18px 22px 22px}
+.br-board h3{font-size:22px;margin-bottom:6px}
+.br-board p{color:var(--mut);font-size:15px;line-height:1.55}
+.br-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.br-card{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:22px}
+.br-tile{height:132px;border-radius:14px;display:flex;align-items:center;justify-content:center;padding:22px;margin-bottom:18px}
+.br-tile img.sq{max-height:52px;max-width:52px}
+.br-tile img.wide{max-height:34px;max-width:100%}
+.br-card h3{font-size:20px;margin-bottom:6px}
+.br-card p{color:var(--mut);font-size:15px;line-height:1.55}
+@media(max-width:860px){.br-boards{grid-template-columns:1fr;gap:18px;margin-bottom:40px}.br-grid{grid-template-columns:1fr 1fr;gap:14px}.br-tile{height:104px;padding:16px}.br-card{padding:16px}}
+@media(max-width:520px){.br-grid{grid-template-columns:1fr}}
+
+/* home branding section */
+.br-home{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.br-hcard{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-hcard img{width:100%;height:340px;object-fit:cover;object-position:top center;display:block}
+.br-hcard figcaption{padding:16px 18px 18px}
+.br-hcard h3{font-size:20px;margin-bottom:4px}
+.br-hcard p{color:var(--mut);font-size:15px;line-height:1.5}
+@media(max-width:860px){.br-home{grid-template-columns:1fr;gap:14px}.br-hcard img{height:250px}}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
 <div class="progress" aria-hidden="true"></div>
 <header class="top"><div class="wrap bar"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>reviv</strong><small>SOLUTIONS</small></span></a>
-<nav class="nav" aria-label="Main"><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a></nav>
+<nav class="nav" aria-label="Main"><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../#branding">Branding</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a></nav>
 <div class="end"><a class="lang" href="../../ar/clinic-no-shows/" hreflang="ar" lang="ar">العربية</a><a class="btn primary sm" href="../contact/">Book a free 15-min Audit</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
-<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Book a free 15-min Audit</a></div></header>
+<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../#branding">Branding</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Book a free 15-min Audit</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>Cutting no-shows in a dental clinic</p><h1 class="reveal">Cutting no-shows in a dental clinic, without buying anything.</h1><p class="lead reveal">A no-show is usually a scheduling problem before it is a patient problem. Four changes cost nothing and move the number.</p></div></section>
 <section class="sec"><div class="wrap"><p class="lead2 reveal">Every clinic knows its no-show rate roughly, and almost none measures it per day and per treatment. Before buying software, four changes to the way the appointment book works will move the number more than any feature.</p><h2 class="h2s">Measure it first, for two weeks</h2><p class="pp reveal">Write down, per day, how many appointments were booked and how many did not arrive, split by treatment type and by how the appointment was made. Two weeks of that tells you whether the problem is a specific day, a specific treatment, or the whole book. Most clinics find it is concentrated, not spread evenly.</p><h2 class="h2s">Remind at the right moment, not twice</h2><p class="pp reveal">A reminder the day before is standard. The one that changes behaviour is the morning-of message with the time, the address and a single word to reply if plans changed. Two reminders far apart beat five, and a reminder that cannot be answered is decoration.</p><h2 class="h2s">Put a deposit on the long slots</h2><p class="pp reveal">A cleaning and a root canal are not the same risk. A small deposit on the treatments that take an hour or more filters the bookings that were never serious, and patients who intend to come do not object to it when it is explained in one sentence.</p><h2 class="h2s">Record who did not come</h2><p class="pp reveal">A no-show that is not written down cannot be recognised next time, and the same patient books the same slot again. One field on the appointment, filled by the front desk at the end of the day, turns a vague feeling into a list.</p><h2 class="h2s">Then let the software help</h2><p class="pp reveal">Once those four exist, a clinic system earns its place: reminders sent from the appointment itself, the no-show recorded in one tap, and the treatment history on the same record as the balance. Buying the system first usually automates a process nobody has decided on.</p><h2 class="h2s">One person owns the list</h2><p class="pp reveal">The no-show list only works if someone reads it. Give it to one person at the front desk, once a day, with a script: we missed you on Tuesday, would you like the same time next week. That call, made from a list rather than from memory, is worth more than any reminder template.</p><div class="svclinks"><a class="link" href="../dental-clinic-software/">Clinic systems <span aria-hidden="true">→</span></a><a class="link" href="../tibops/">TibOps <span aria-hidden="true">→</span></a></div></div></section>

@@ -427,14 +427,40 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 
 @media (min-width:981px){html[dir="rtl"] .nav{gap:17px;font-size:13.5px}}
 @media (min-width:981px) and (max-width:1240px){html[dir="rtl"] .nav{gap:11px;font-size:12.5px}}
+
+/* branding page */
+.br-boards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:60px}
+.br-board{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-board img{width:100%;height:auto;display:block}
+.br-board figcaption{padding:18px 22px 22px}
+.br-board h3{font-size:22px;margin-bottom:6px}
+.br-board p{color:var(--mut);font-size:15px;line-height:1.55}
+.br-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.br-card{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:22px}
+.br-tile{height:132px;border-radius:14px;display:flex;align-items:center;justify-content:center;padding:22px;margin-bottom:18px}
+.br-tile img.sq{max-height:52px;max-width:52px}
+.br-tile img.wide{max-height:34px;max-width:100%}
+.br-card h3{font-size:20px;margin-bottom:6px}
+.br-card p{color:var(--mut);font-size:15px;line-height:1.55}
+@media(max-width:860px){.br-boards{grid-template-columns:1fr;gap:18px;margin-bottom:40px}.br-grid{grid-template-columns:1fr 1fr;gap:14px}.br-tile{height:104px;padding:16px}.br-card{padding:16px}}
+@media(max-width:520px){.br-grid{grid-template-columns:1fr}}
+
+/* home branding section */
+.br-home{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.br-hcard{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-hcard img{width:100%;height:340px;object-fit:cover;object-position:top center;display:block}
+.br-hcard figcaption{padding:16px 18px 18px}
+.br-hcard h3{font-size:20px;margin-bottom:4px}
+.br-hcard p{color:var(--mut);font-size:15px;line-height:1.5}
+@media(max-width:860px){.br-home{grid-template-columns:1fr;gap:14px}.br-hcard img{height:250px}}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
 <div class="progress" aria-hidden="true"></div>
 <header class="top"><div class="wrap bar"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>reviv</strong><small>SOLUTIONS</small></span></a>
-<nav class="nav" aria-label="Main"><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a></nav>
+<nav class="nav" aria-label="Main"><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../#branding">Branding</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a></nav>
 <div class="end"><a class="lang" href="../../ar/real-estate-crm-checklist/" hreflang="ar" lang="ar">العربية</a><a class="btn primary sm" href="../contact/">Book a free 15-min Audit</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
-<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Book a free 15-min Audit</a></div></header>
+<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../#branding">Branding</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Book a free 15-min Audit</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>Choosing a real-estate CRM: eight checks before you sign</p><h1 class="reveal">Eight things to check before you buy a real-estate CRM.</h1><p class="lead reveal">Most CRM purchases fail on the same few points. Here is what to test before you pay, in the order that saves the most money.</p></div></section>
 <section class="sec"><div class="wrap"><p class="lead2 reveal">A CRM is easy to demo and hard to live with. The demo shows a clean board with five leads on it; your office has four thousand, arriving from portals, WhatsApp and walk-ins, and two agents who both claim the same buyer. These are the checks that separate the two.</p><h2 class="h2s">1. Where do leads actually come from?</h2><p class="pp reveal">List every source you use today: property portals, Facebook, WhatsApp, the phone, walk-ins, referrals. Then ask the vendor to show each one landing in the system with its source attached. A CRM that only understands manual entry turns your best channel into data entry.</p><h2 class="h2s">2. Is unit availability one number?</h2><p class="pp reveal">Ask to see a unit marked reserved, then sold, then released, and watch what the availability report says after each step. If availability is a field someone edits by hand rather than a result of the reservations, two people will quote two different answers the same afternoon.</p><h2 class="h2s">3. Does it hold rentals as well as sales?</h2><p class="pp reveal">If you manage rentals, the contract, the renewal date and the payment schedule have to live on the same customer record as the sale. Test a customer who has both at once. Systems that treat rentals as a separate module usually mean a second customer file.</p><h2 class="h2s">4. Can you keep your own stage names?</h2><p class="pp reveal">Your team sells in stages it already understands. If the system forces its own pipeline, the first month is spent arguing about what stage a deal is in. Configurable stages, with reports that follow them, cost nothing to ask for.</p><h2 class="h2s">5. What happens when an agent leaves?</h2><p class="pp reveal">Reassign a lead in the trial and check that the notes, calls and history move with it, and that the previous owner stays visible in the record. A CRM that loses history on reassignment teaches agents to keep their own spreadsheet on the side.</p><h2 class="h2s">6. Arabic and English on the same record</h2><p class="pp reveal">If part of the team works in Arabic and management reads reports in English, test both on one record. A system that switches language per user but not per field produces reports nobody can read.</p><h2 class="h2s">7. Can your current leads come across?</h2><p class="pp reveal">Ask for a real import of a sample of your own sheet, not a demo file, and look at what it does with duplicates and empty phone numbers. Anything the import cannot match should be listed for a person to decide, not dropped silently.</p><h2 class="h2s">8. What does month two look like?</h2><p class="pp reveal">The demo is week one. Ask what support looks like in month two, who answers, and what a change costs after launch. A short setup engagement is fine; an open-ended consultancy is not.</p><div class="svclinks"><a class="link" href="../real-estate-crm/">Real-estate CRM <span aria-hidden="true">→</span></a><a class="link" href="../sakn-desk/">Sakn Desk <span aria-hidden="true">→</span></a></div></div></section>

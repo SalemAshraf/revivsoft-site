@@ -427,14 +427,40 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 
 @media (min-width:981px){html[dir="rtl"] .nav{gap:17px;font-size:13.5px}}
 @media (min-width:981px) and (max-width:1240px){html[dir="rtl"] .nav{gap:11px;font-size:12.5px}}
+
+/* branding page */
+.br-boards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:60px}
+.br-board{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-board img{width:100%;height:auto;display:block}
+.br-board figcaption{padding:18px 22px 22px}
+.br-board h3{font-size:22px;margin-bottom:6px}
+.br-board p{color:var(--mut);font-size:15px;line-height:1.55}
+.br-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.br-card{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:22px}
+.br-tile{height:132px;border-radius:14px;display:flex;align-items:center;justify-content:center;padding:22px;margin-bottom:18px}
+.br-tile img.sq{max-height:52px;max-width:52px}
+.br-tile img.wide{max-height:34px;max-width:100%}
+.br-card h3{font-size:20px;margin-bottom:6px}
+.br-card p{color:var(--mut);font-size:15px;line-height:1.55}
+@media(max-width:860px){.br-boards{grid-template-columns:1fr;gap:18px;margin-bottom:40px}.br-grid{grid-template-columns:1fr 1fr;gap:14px}.br-tile{height:104px;padding:16px}.br-card{padding:16px}}
+@media(max-width:520px){.br-grid{grid-template-columns:1fr}}
+
+/* home branding section */
+.br-home{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.br-hcard{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-hcard img{width:100%;height:340px;object-fit:cover;object-position:top center;display:block}
+.br-hcard figcaption{padding:16px 18px 18px}
+.br-hcard h3{font-size:20px;margin-bottom:4px}
+.br-hcard p{color:var(--mut);font-size:15px;line-height:1.5}
+@media(max-width:860px){.br-home{grid-template-columns:1fr;gap:14px}.br-hcard img{height:250px}}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
 <div class="progress" aria-hidden="true"></div>
 <header class="top"><div class="wrap bar"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>reviv</strong><small>SOLUTIONS</small></span></a>
-<nav class="nav" aria-label="Main"><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/" class=on>FAQ</a><a href="../contact/">Contact</a></nav>
+<nav class="nav" aria-label="Main"><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../#branding">Branding</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/" class=on>FAQ</a><a href="../contact/">Contact</a></nav>
 <div class="end"><a class="lang" href="../../ar/faq/" hreflang="ar" lang="ar">العربية</a><a class="btn primary sm" href="../contact/">Book a free 15-min Audit</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
-<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/" class=on>FAQ</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Book a free 15-min Audit</a></div></header>
+<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../#branding">Branding</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/" class=on>FAQ</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Book a free 15-min Audit</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>FAQ</p><h1 class="reveal">The questions buyers actually ask.</h1><p class="lead reveal">Straight answers on price, time, ownership and support. If something is missing, ask and we will add it.</p></div></section>
 <section class="sec"><div class="wrap"><div class="faq"><details class="reveal"><summary>How is a project priced?</summary><p>Fixed scope is priced as a fixed amount, agreed in writing before we start. Work that cannot be scoped up front, like ongoing SEO or support, is a monthly amount with a written list of what it covers. Hosting is a yearly plan with a published price.</p></details><details class="reveal"><summary>How long does a project take?</summary><p>A company site takes 3 to 5 weeks. A custom system or a product build runs in two-week increments, and you see working screens at the end of each one. We give a date range with the scope, not a single date.</p></details><details class="reveal"><summary>Who owns the code?</summary><p>You do. The repository, the database and the documentation are handed to you at launch, in your own accounts. We keep no lock on it: if you want another team to continue, they can.</p></details><details class="reveal"><summary>What happens after launch?</summary><p>Every build ends with a support window, usually a month, for fixes and adjustments. After that you can take a maintenance agreement, or call us for small pieces of work as they come.</p></details><details class="reveal"><summary>Do you host what you build?</summary><p>Only if you want us to. We run managed hosting with nightly backups and monitoring, and we also hand over sites to infrastructure you already have. There is no requirement to host with us.</p></details><details class="reveal"><summary>Can you work in Arabic and English?</summary><p>Both are first-class. Arabic is written as Arabic, not translated from an English draft, and every page exists as its own URL in each language with hreflang between them.</p></details><details class="reveal"><summary>Can you take over a system someone else built?</summary><p>Yes, after a short audit. We read the code, tell you what state it is in and what it would cost to continue, and you decide before anything is changed.</p></details><details class="reveal"><summary>Who writes the content?</summary><p>We write it with you. We interview the people who sell and support, draft the copy, and you correct it. We do not ship lorem or placeholders.</p></details><details class="reveal"><summary>How do payments work?</summary><p>A deposit to start, then payments tied to the increments you have already seen. Nothing is invoiced for work you have not been shown.</p></details><details class="reveal"><summary>Do you sign an NDA?</summary><p>Yes, before the first technical conversation if you want one.</p></details></div></div></section>

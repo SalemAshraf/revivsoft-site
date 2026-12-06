@@ -427,14 +427,40 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 
 @media (min-width:981px){html[dir="rtl"] .nav{gap:17px;font-size:13.5px}}
 @media (min-width:981px) and (max-width:1240px){html[dir="rtl"] .nav{gap:11px;font-size:12.5px}}
+
+/* branding page */
+.br-boards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:60px}
+.br-board{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-board img{width:100%;height:auto;display:block}
+.br-board figcaption{padding:18px 22px 22px}
+.br-board h3{font-size:22px;margin-bottom:6px}
+.br-board p{color:var(--mut);font-size:15px;line-height:1.55}
+.br-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.br-card{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:22px}
+.br-tile{height:132px;border-radius:14px;display:flex;align-items:center;justify-content:center;padding:22px;margin-bottom:18px}
+.br-tile img.sq{max-height:52px;max-width:52px}
+.br-tile img.wide{max-height:34px;max-width:100%}
+.br-card h3{font-size:20px;margin-bottom:6px}
+.br-card p{color:var(--mut);font-size:15px;line-height:1.55}
+@media(max-width:860px){.br-boards{grid-template-columns:1fr;gap:18px;margin-bottom:40px}.br-grid{grid-template-columns:1fr 1fr;gap:14px}.br-tile{height:104px;padding:16px}.br-card{padding:16px}}
+@media(max-width:520px){.br-grid{grid-template-columns:1fr}}
+
+/* home branding section */
+.br-home{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.br-hcard{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-hcard img{width:100%;height:340px;object-fit:cover;object-position:top center;display:block}
+.br-hcard figcaption{padding:16px 18px 18px}
+.br-hcard h3{font-size:20px;margin-bottom:4px}
+.br-hcard p{color:var(--mut);font-size:15px;line-height:1.5}
+@media(max-width:860px){.br-home{grid-template-columns:1fr;gap:14px}.br-hcard img{height:250px}}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
 <div class="progress" aria-hidden="true"></div>
 <header class="top"><div class="wrap bar"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>reviv</strong><small>SOLUTIONS</small></span></a>
-<nav class="nav" aria-label="Main"><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a></nav>
+<nav class="nav" aria-label="Main"><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../#branding">Branding</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a></nav>
 <div class="end"><a class="lang" href="../../ar/uae/" hreflang="ar" lang="ar">العربية</a><a class="btn primary sm" href="../contact/">Book a free 15-min Audit</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
-<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Book a free 15-min Audit</a></div></header>
+<div class="drawer" hidden><a href="../services/">Services</a><a href="../products/">Products</a><a href="../work/">Work</a><a href="../#branding">Branding</a><a href="../insights/">Insights</a><a href="../hosting/">Hosting</a><a href="../process/">Process</a><a href="../about/">About</a><a href="../faq/">FAQ</a><a href="../contact/">Contact</a><a class="btn primary" href="../contact/">Book a free 15-min Audit</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>Software company in UAE</p><h1 class="reveal">Software, systems and websites for companies in the UAE.</h1><p class="lead reveal">Custom software development in the UAE, in Arabic and English, for companies that need the system to match how they work.</p></div></section>
 <section class="sec"><div class="wrap"><p class="lead2 reveal">Companies in the UAE tend to be comparing a package against a build, and the honest answer is that it depends on whether the process is the advantage. This page says which of our services fit which case, from Dubai and Abu Dhabi, without the usual everything-to-everyone list.</p><h2 class="h2s">Custom software development in UAE</h2><p class="pp reveal">We build the workflow, the permissions, the reports and the integrations, then hand over the code and the database. Arabic and English on the same records, with an audit log on every change and permissions per role. A company in Dubai or Abu Dhabi gets a written scope and a fixed price before the build, not an estimate that moves.</p><h2 class="h2s">ERP systems in Dubai and Abu Dhabi</h2><p class="pp reveal">An ERP system in the UAE usually has to satisfy two audiences at once: the operations team that wants the workflow to match the floor, and the finance team that needs the month to close. One movement record per sale, purchase and adjustment is what lets both read the same number. ERP system in Dubai projects often add a second entity, which is a permissions design question.</p><h2 class="h2s">HR, real estate and clinic systems</h2><p class="pp reveal">HR software in the UAE runs into shift patterns, a mixed-language workforce and approvals that happen on a phone. Real estate CRM in the UAE holds leads, unit availability and rental contracts, and the rental side matters as much as sales. Dental clinic software in the UAE covers appointments, the patient file with treatment history, and a collection that matches the invoices.</p><h2 class="h2s">Websites, stores and SEO</h2><p class="pp reveal">A web design company in the UAE is easy to find; the test is the Arabic page on a phone. Ecommerce website design in the UAE adds payment, shipping and the confirmation step, which for cash-on-delivery orders is where the money is saved. SEO company in the UAE work starts with indexing and separate language URLs, because nothing else works on top of those.</p><h2 class="h2s">WhatsApp automation and hosting</h2><p class="pp reveal">WhatsApp automation for businesses in the UAE is order confirmation, shipping updates and the same five answers, sent by the system on the official WhatsApp Business Platform. Web hosting in the UAE runs on infrastructure we manage, with yearly plans published in USD.</p><h2 class="h2s">Questions</h2><div class="faq"><details class="reveal"><summary>Do you work remotely with companies in the UAE?</summary><p>Yes. Remote delivery with a weekly call, a staging copy your team tests with real records, and a documented handover. Travel is not part of the standard engagement.</p></details><details class="reveal"><summary>Dubai and Abu Dhabi both?</summary><p>Yes, and the work is not limited by city since it runs remotely.</p></details><details class="reveal"><summary>How are projects priced?</summary><p>Fixed scope, fixed price, agreed before the build. Hosting is a separate yearly plan in USD.</p></details></div><div class="svclinks"><a class="link" href="../services/">All services <span aria-hidden="true">→</span></a><a class="link" href="../saudi-arabia/">Saudi Arabia <span aria-hidden="true">→</span></a><a class="link" href="../alexandria/">Alexandria <span aria-hidden="true">→</span></a><a class="link" href="../egypt/">Egypt <span aria-hidden="true">→</span></a><a class="link" href="../saudi-arabia/">Saudi Arabia <span aria-hidden="true">→</span></a><a class="link" href="../kuwait/">Kuwait <span aria-hidden="true">→</span></a></div></div></section>

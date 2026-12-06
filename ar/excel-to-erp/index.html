@@ -427,14 +427,40 @@ footer{border-top:1px solid var(--line);padding:80px 0 0;background:#0a0710}
 
 @media (min-width:981px){html[dir="rtl"] .nav{gap:17px;font-size:13.5px}}
 @media (min-width:981px) and (max-width:1240px){html[dir="rtl"] .nav{gap:11px;font-size:12.5px}}
+
+/* branding page */
+.br-boards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-bottom:60px}
+.br-board{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-board img{width:100%;height:auto;display:block}
+.br-board figcaption{padding:18px 22px 22px}
+.br-board h3{font-size:22px;margin-bottom:6px}
+.br-board p{color:var(--mut);font-size:15px;line-height:1.55}
+.br-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.br-card{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:22px}
+.br-tile{height:132px;border-radius:14px;display:flex;align-items:center;justify-content:center;padding:22px;margin-bottom:18px}
+.br-tile img.sq{max-height:52px;max-width:52px}
+.br-tile img.wide{max-height:34px;max-width:100%}
+.br-card h3{font-size:20px;margin-bottom:6px}
+.br-card p{color:var(--mut);font-size:15px;line-height:1.55}
+@media(max-width:860px){.br-boards{grid-template-columns:1fr;gap:18px;margin-bottom:40px}.br-grid{grid-template-columns:1fr 1fr;gap:14px}.br-tile{height:104px;padding:16px}.br-card{padding:16px}}
+@media(max-width:520px){.br-grid{grid-template-columns:1fr}}
+
+/* home branding section */
+.br-home{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.br-hcard{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.br-hcard img{width:100%;height:340px;object-fit:cover;object-position:top center;display:block}
+.br-hcard figcaption{padding:16px 18px 18px}
+.br-hcard h3{font-size:20px;margin-bottom:4px}
+.br-hcard p{color:var(--mut);font-size:15px;line-height:1.5}
+@media(max-width:860px){.br-home{grid-template-columns:1fr;gap:14px}.br-hcard img{height:250px}}
 </style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body class="inner">
 <div class="progress" aria-hidden="true"></div>
 <header class="top"><div class="wrap bar"><a class="logo" href="../" aria-label="Reviv Solutions"><img src="../../assets/reviv-icon.svg" alt="" width="40" height="40"><span class="wm"><strong>ريفيف</strong><small>SOLUTIONS</small></span></a>
-<nav class="nav" aria-label="Main"><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a></nav>
+<nav class="nav" aria-label="Main"><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../#branding">الهوية</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a></nav>
 <div class="end"><a class="lang" href="../../en/excel-to-erp/" hreflang="en" lang="en">English</a><a class="btn primary sm" href="../contact/">احجز أوديت مجاني 15 دقيقة</a><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></div>
-<div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">احجز أوديت مجاني 15 دقيقة</a></div></header>
+<div class="drawer" hidden><a href="../services/">الخدمات</a><a href="../products/">المنتجات</a><a href="../work/">أعمالنا</a><a href="../#branding">الهوية</a><a href="../insights/">مقالات</a><a href="../hosting/">الاستضافة</a><a href="../process/">طريقة العمل</a><a href="../about/">عن ريفيف</a><a href="../faq/">أسئلة</a><a href="../contact/">تواصل معنا</a><a class="btn primary" href="../contact/">احجز أوديت مجاني 15 دقيقة</a></div></header>
 <main>
 <section class="phero"><div class="glow" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap"><p class="eyebrow reveal"><i></i>إمتى الشيتات تبطّل تكفي</p><h1 class="reveal">إمتى الشيتات تبطّل تكفي شركة بتكبر؟</h1><p class="lead reveal">إكسل مش المشكلة. المشكلة خمس شيتات مبقتش تتفق، وشخص واحد عارف إزاي بيتوصلوا.</p></div></section>
 <section class="sec"><div class="wrap"><p class="lead2 reveal">كل شركة بتبدأ على شيتات، وده القرار الصح. المشكلة بتبدأ بعدين، لما نفس رقم المخزون يبقى في تلات ملفات، والشهر يقفل بعد تلات أسابيع، والشخص الوحيد اللي فاهم المعادلات يكون في أجازة.</p><h2 class="h2s">العلامات، بالترتيب اللي بتوجع بيه</h2><p class="pp reveal">مخزون مختلف بين شيت المخزن وشيت البيع. فواتير بتتبني بالإيد كل شهر. فرع بيبلّغ بصيغته وحد بيرجع يكتبها مركزيًا. أرقام بتتغير لما الملف يتفتح على جهاز تاني. أي اتنين من دول، والشيت بقى بيكلف أكتر من نظام.</p><h2 class="h2s">الـERP بيصلح إيه الأول</h2><p class="pp reveal">مش كل حاجة مرة واحدة. أول إصلاح سجل حركة واحد: كل بيع وشراء وتسوية مخزون بيتكتبوا مرة واحدة، بوقت وشخص. ولما ده موجود، تقرير المخزون وتقرير الحسابات بيقروا نفس المصدر، والخلاف على مين صح بيختفي.</p><h2 class="h2s">واللي مش بيصلحه</h2><p class="pp reveal">النظام مش بيقرر شجرة حساباتك ولا بنية أصنافك ولا مين يوافق على خصم. دي قرارات، والمشروع اللي بيبدأ قبل ما تتاخد بيتحول لطريقة غالية جدًا لاكتشافها. اكتبها الأول، والتظبيط هو الجزء السهل.</p><h2 class="h2s">الترحيل هو الجزء الخطر</h2><p class="pp reveal">الأرصدة الافتتاحية وجرد المخزون الفعلي هما اللي بيقرروا إذا كان حد هيثق في النظام في الشهر التاني. عدّ، وطابق مع الملفات القديمة، وبعدها انزل. ترحيل بيخمّن مخزون افتتاحي بيطلع تقارير شكلها صح وهي غلط، وده أسوأ من مفيش تقارير.</p><h2 class="h2s">سيب حاجة قديمة، بقصد</h2><p class="pp reveal">شغّل النظام الجديد جنب الملفات القديمة قفل شهر واحد. ولما يتفقوا، شيل الملفات. الشركات اللي بتبدّل كل حاجة في ويك إند واحد بتقضي الشهر اللي بعده تشرح فروق مش قادرة ترجعها.</p><h2 class="h2s">الاستنى بيكلف كام</h2><p class="pp reveal">شهر بيقفل بعد تلات أسابيع معناه إن كل قرار في الشهر ده اتاخد على أرقام محدش راجعها. ده التكلفة الحقيقية للبقاء على الشيتات: مش الترخيص اللي بتوفره، لكن القرارات اللي بتتاخد على رقم بيطلع غلط بعد أسبوعين. سعّر التأخير مرة، بأمانة، والنظام غالبًا هيبان رخيص.</p><div class="svclinks"><a class="link" href="../erp-systems/">أنظمة ERP <span aria-hidden="true">←</span></a><a class="link" href="../systems-integration/">ربط الأنظمة <span aria-hidden="true">←</span></a></div></div></section>
