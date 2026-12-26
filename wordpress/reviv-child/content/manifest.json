@@ -1,0 +1,341 @@
+{
+ "new": [
+  {
+   "lang": "ar",
+   "slug": "shopify",
+   "file": "ar/shopify.html",
+   "page_title": "متاجر شوبيفاي",
+   "title": "تصميم متجر شوبيفاي في مصر والسعودية | ريفيف سوليوشنز",
+   "description": "بنصمم متجر شوبيفاي بالعربي والإنجليزي: ثيم وصفحات منتجات وبوابة دفع محلية وشحن وتأكيد طلبات على واتساب. نطاق مكتوب وسعر ثابت."
+  },
+  {
+   "lang": "ar",
+   "slug": "wordpress",
+   "file": "ar/wordpress.html",
+   "page_title": "مواقع ووردبريس",
+   "title": "تصميم مواقع ووردبريس للشركات | ريفيف سوليوشنز",
+   "description": "تصميم موقع ووردبريس لشركتك بالعربي والإنجليزي: قالب خفيف، وصفحات تعدّلها بنفسك، وحماية ونسخ احتياطي وأساس سيو مضبوط من الأول."
+  },
+  {
+   "lang": "ar",
+   "slug": "ecommerce",
+   "file": "ar/ecommerce.html",
+   "page_title": "المتاجر الإلكترونية",
+   "title": "تصميم متجر إلكتروني في مصر والسعودية | ريفيف سوليوشنز",
+   "description": "تصميم متجر إلكتروني على شوبيفاي أو ووكومرس أو مخصص، بالدفع والشحن المناسبين لمصر والسعودية، وتأكيد طلبات على واتساب. بنطاق مكتوب."
+  },
+  {
+   "lang": "ar",
+   "slug": "mobile-apps",
+   "file": "ar/mobile-apps.html",
+   "page_title": "تصميم التطبيقات",
+   "title": "شركة تصميم تطبيقات موبايل وويب | ريفيف سوليوشنز",
+   "description": "تصميم وبرمجة تطبيقات لشركتك بالعربي والإنجليزي: تطبيق ويب، أو أندرويد وآيفون. بنبدأ بنسخة أولى صغيرة، بنطاق مكتوب وسعر ثابت."
+  },
+  {
+   "lang": "ar",
+   "slug": "shopify-vs-woocommerce",
+   "file": "ar/shopify-vs-woocommerce.html",
+   "page_title": "شوبيفاي ولا ووكومرس؟",
+   "title": "شوبيفاي ولا ووكومرس: تختار إيه لمتجرك في مصر أو السعودية؟",
+   "description": "مقارنة عملية بين شوبيفاي وووكومرس لمتاجر مصر والسعودية: التكلفة والدفع والسرعة والسيو، وإمتى تختار كل واحد."
+  },
+  {
+   "lang": "en",
+   "slug": "shopify",
+   "file": "en/shopify.html",
+   "page_title": "Shopify stores",
+   "title": "Shopify Store Design in Egypt & Saudi Arabia | Reviv",
+   "description": "Shopify stores in Arabic and English: theme, product pages, local payment gateway, shipping and WhatsApp order confirmation. Written scope, fixed price."
+  },
+  {
+   "lang": "en",
+   "slug": "wordpress",
+   "file": "en/wordpress.html",
+   "page_title": "WordPress websites",
+   "title": "WordPress Website Design for Companies | Reviv Solutions",
+   "description": "WordPress sites in Arabic and English: a light custom theme, pages you edit yourself, security, backups and SEO basics set up from day one."
+  },
+  {
+   "lang": "en",
+   "slug": "ecommerce",
+   "file": "en/ecommerce.html",
+   "page_title": "Online stores",
+   "title": "Ecommerce Website Design, Egypt & Saudi Arabia | Reviv",
+   "description": "Online stores on Shopify, WooCommerce or custom code, with payment and shipping for Egypt and Saudi Arabia and WhatsApp order confirmation."
+  },
+  {
+   "lang": "en",
+   "slug": "mobile-apps",
+   "file": "en/mobile-apps.html",
+   "page_title": "App development",
+   "title": "Mobile & Web App Development Company | Reviv Solutions",
+   "description": "App design and development in Arabic and English: web apps, or Android and iPhone. We start with a small first version, a written scope and a fixed price."
+  },
+  {
+   "lang": "en",
+   "slug": "shopify-vs-woocommerce",
+   "file": "en/shopify-vs-woocommerce.html",
+   "page_title": "Shopify or WooCommerce?",
+   "title": "Shopify or WooCommerce for a Store in Egypt or KSA?",
+   "description": "A practical comparison of Shopify and WooCommerce for stores in Egypt and Saudi Arabia: cost, payment, speed, SEO and when to choose each."
+  }
+ ],
+ "replace": [
+  {
+   "lang": "ar",
+   "slug": "",
+   "file": "ar/home.html",
+   "page_title": "الرئيسية",
+   "title": "شركة برمجيات وتصميم مواقع في مصر | ريفيف سوليوشنز",
+   "description": "بنصمم مواقع ووردبريس ومتاجر شوبيفاي وتطبيقات وأنظمة، ومعاها سيو واستضافة. بالعربي والإنجليزي، لشركات في مصر والسعودية، بنطاق مكتوب وسعر ثابت."
+  },
+  {
+   "lang": "ar",
+   "slug": "saudi-arabia",
+   "file": "ar/saudi-arabia.html",
+   "page_title": "السعودية",
+   "title": "شركة تصميم مواقع وبرمجيات في السعودية | ريفيف سوليوشنز",
+   "description": "تصميم مواقع ومتاجر إلكترونية وأنظمة وسيو للشركات في الرياض وجدة وبقية المملكة. عمل عن بُعد بنطاق مكتوب وسعر ثابت قبل التنفيذ."
+  },
+  {
+   "lang": "en",
+   "slug": "",
+   "file": "en/home.html",
+   "page_title": "Home",
+   "title": "Web Design & Software Company in Egypt | Reviv Solutions",
+   "description": "WordPress sites, Shopify stores, apps and custom systems, with SEO and hosting. Arabic and English, for companies in Egypt and Saudi Arabia. Fixed price."
+  }
+ ],
+ "edit": [
+  {
+   "lang": "ar",
+   "slug": "web-design",
+   "title": "شركة تصميم مواقع في مصر والسعودية | ريفيف سوليوشنز",
+   "description": "تصميم مواقع شركات بالعربي والإنجليزي، سريعة على الموبايل ومكتوبة على اللي بتبيعه. من 4 لـ6 أسابيع، بنطاق مكتوب وسعر ثابت.",
+   "h1": "شركة تصميم مواقع في مصر والسعودية",
+   "lead": "موقع مبني على اللي بتبيعه، بالعربي والإنجليزي، وسريع على الموبايل.",
+   "replace": [
+    [
+     "<div class=\"svclinks\">",
+     "<div class=\"svclinks\"><a class=\"link\" href=\"../wordpress/\">مواقع ووردبريس</a><a class=\"link\" href=\"../shopify/\">متاجر شوبيفاي</a><a class=\"link\" href=\"../ecommerce/\">المتاجر الإلكترونية</a>"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "slug": "seo-services",
+   "title": "شركة سيو في مصر والسعودية | ريفيف سوليوشنز",
+   "description": "فحص تقني وهيكل صفحات ومحتوى عربي وإنجليزي بيجاوب اللي عميلك بيدور عليه. تقرير شهري من Search Console بتاعك، ومن غير وعود بترتيب.",
+   "h1": "شركة سيو في مصر والسعودية",
+   "lead": "إصلاحات تقنية وهيكل صفحات ومحتوى يوصّلك للي بيدوروا عليك فعلًا.",
+   "replace": []
+  },
+  {
+   "lang": "ar",
+   "slug": "custom-software",
+   "title": "برمجة أنظمة مخصصة للشركات | ريفيف سوليوشنز",
+   "description": "نظام على مقاس طريقة شغلك، بالعربي والإنجليزي: صلاحيات وتقارير وربط. نطاق مكتوب وسعر ثابت، والكود ملكك.",
+   "h1": "برمجة أنظمة مخصصة للشركات",
+   "lead": "نظام على مقاس شغلك، مش أداة بتلف شغلك حواليها.",
+   "replace": [
+    [
+     "<div class=\"svclinks\">",
+     "<div class=\"svclinks\"><a class=\"link\" href=\"../mobile-apps/\">تصميم التطبيقات</a>"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "slug": "erp-systems",
+   "title": "نظام ERP للشركات في مصر والسعودية | ريفيف سوليوشنز",
+   "description": "نظام ERP يجمع المبيعات والمخزون والمشتريات والحسابات في مكان واحد، بالعربي والإنجليزي، وبصلاحيات لكل فرع.",
+   "h1": "نظام ERP للشركات في مصر والسعودية",
+   "lead": "مبيعات ومخزون ومشتريات وحسابات في مكان واحد، وأرقام متطابقة مع بعضها.",
+   "replace": []
+  },
+  {
+   "lang": "ar",
+   "slug": "hosting",
+   "title": "استضافة مواقع في مصر من 1,250 جنيه في السنة | ريفيف",
+   "description": "باقات استضافة سنوية بالجنيه: SSL وحسابات بريد وخادم LiteSpeed وبوابة عميل، ونسخ احتياطي يومي في Business وEnterprise.",
+   "h1": "استضافة مواقع في مصر",
+   "replace": []
+  },
+  {
+   "lang": "ar",
+   "slug": "services",
+   "title": "خدمات البرمجة وتصميم المواقع والسيو | ريفيف سوليوشنز",
+   "description": "مواقع ووردبريس، ومتاجر شوبيفاي، وتطبيقات، وأنظمة مخصصة، وسيو، واستضافة. اختار الخدمة اللي توصلك للنتيجة اللي عايزها.",
+   "h1": "خدمات البرمجة وتصميم المواقع والسيو",
+   "replace": [
+    [
+     "<h3>مواقع ووردبريس وشوبيفاي</h3><p>مواقع شركات ومتاجر، بالعربي والإنجليزي.</p>",
+     "<h3>مواقع ووردبريس وشوبيفاي</h3><p>مواقع شركات ومتاجر، بالعربي والإنجليزي.</p><p class=\"svclinks\"><a class=\"link\" href=\"../wordpress/\">ووردبريس</a><a class=\"link\" href=\"../shopify/\">شوبيفاي</a><a class=\"link\" href=\"../ecommerce/\">المتاجر الإلكترونية</a></p>"
+    ],
+    [
+     "<p>أنظمة مخصصة ومنتجات اشتراك: CRM وERP وموارد بشرية وإدارة عيادات وجيمات.</p>",
+     "<p>أنظمة مخصصة ومنتجات اشتراك: CRM وERP وموارد بشرية وإدارة عيادات وجيمات.</p><p class=\"svclinks\"><a class=\"link\" href=\"../custom-software/\">أنظمة مخصصة</a><a class=\"link\" href=\"../mobile-apps/\">التطبيقات</a></p>"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "slug": "faq",
+   "replace": [
+    [
+     "موقع شركة 3 لـ5 أسابيع",
+     "موقع شركة من 4 لـ6 أسابيع"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "slug": "insights",
+   "title": "مقالات عن المواقع والأنظمة والسيو العربي | ريفيف",
+   "description": "مقالات عملية بالعربي عن اختيار الأنظمة وتصميم المتاجر والسيو العربي وتنظيم الشغل، من فريق ريفيف سوليوشنز.",
+   "h1": "مقالات عن المواقع والأنظمة والسيو",
+   "replace": [
+    [
+     "ست ملاحظات، بتتفلتر حسب اللي بتتعامل معاه. مفيش مقال جديد هنا؛ ده الشغل مكتوب.",
+     "سبع مقالات، بتتفلتر حسب اللي بتتعامل معاه."
+    ],
+    [
+     "بيبان 6 من 6",
+     "بيبان 7 من 7"
+    ],
+    [
+     "id=\"ins-list\">",
+     "id=\"ins-list\"><a class=\"acard reveal\" data-topic=\"store\" href=\"../shopify-vs-woocommerce/\"><h3>شوبيفاي ولا ووكومرس لمتجرك؟</h3><p>الفرق في التكلفة والدفع والصيانة لمتاجر مصر والسعودية، وإمتى تختار كل واحد.</p><span class=\"arr\" aria-hidden=\"true\">←</span></a>"
+    ]
+   ]
+  },
+  {
+   "lang": "ar",
+   "slug": "egypt",
+   "title": "شركة برمجيات وتصميم مواقع في القاهرة ومصر | ريفيف",
+   "replace": []
+  },
+  {
+   "lang": "en",
+   "slug": "web-design",
+   "title": "Web Design Company in Egypt & Saudi Arabia | Reviv",
+   "description": "Company websites in Arabic and English, fast on a phone and written around what you sell. 4 to 6 weeks, with a written scope and a fixed price.",
+   "h1": "Web design company in Egypt and Saudi Arabia",
+   "lead": "A site built around what you sell, in Arabic and English, fast on a phone.",
+   "replace": [
+    [
+     "<div class=\"svclinks\">",
+     "<div class=\"svclinks\"><a class=\"link\" href=\"../wordpress/\">WordPress websites</a><a class=\"link\" href=\"../shopify/\">Shopify stores</a><a class=\"link\" href=\"../ecommerce/\">Online stores</a>"
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "slug": "seo-services",
+   "title": "SEO Company in Egypt & Saudi Arabia | Reviv Solutions",
+   "description": "Technical audit, page structure and Arabic and English content that answers what buyers search for. Monthly report from your own Search Console.",
+   "h1": "SEO company in Egypt and Saudi Arabia",
+   "lead": "Technical fixes, page structure and content that put you in front of buyers who are already searching.",
+   "replace": []
+  },
+  {
+   "lang": "en",
+   "slug": "custom-software",
+   "title": "Custom Software Development Company | Reviv Solutions",
+   "description": "A system built around how you work, in Arabic and English, with permissions, reports and integrations. Written scope, fixed price, and you own the code.",
+   "h1": "Custom software development for companies",
+   "lead": "A system built for your process instead of a tool you bend your process around.",
+   "replace": [
+    [
+     "<div class=\"svclinks\">",
+     "<div class=\"svclinks\"><a class=\"link\" href=\"../mobile-apps/\">App development</a>"
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "slug": "erp-systems",
+   "title": "ERP System for Companies in Egypt & Saudi Arabia | Reviv",
+   "description": "Sales, stock, purchasing and accounts in one ERP system, in Arabic and English, with permissions for every branch.",
+   "h1": "ERP systems for companies in Egypt and Saudi Arabia",
+   "lead": "Sales, stock, purchasing and accounts in one place, with numbers that agree with each other.",
+   "replace": []
+  },
+  {
+   "lang": "en",
+   "slug": "hosting",
+   "title": "Web Hosting in Egypt from EGP 1,250 a Year | Reviv",
+   "description": "Yearly hosting plans in EGP: SSL, email accounts, LiteSpeed servers and a client portal, with daily backups on Business and Enterprise.",
+   "h1": "Web hosting in Egypt",
+   "replace": []
+  },
+  {
+   "lang": "en",
+   "slug": "services",
+   "title": "Software, Web Design and SEO Services | Reviv Solutions",
+   "description": "WordPress sites, Shopify stores, apps, custom systems, SEO and hosting. Pick the service that gets you to the result you want.",
+   "h1": "Software, web design and SEO services",
+   "replace": [
+    [
+     "<h3>Websites, WordPress and Shopify</h3><p>Company sites and online stores, in Arabic and English.</p>",
+     "<h3>Websites, WordPress and Shopify</h3><p>Company sites and online stores, in Arabic and English.</p><p class=\"svclinks\"><a class=\"link\" href=\"../wordpress/\">WordPress</a><a class=\"link\" href=\"../shopify/\">Shopify</a><a class=\"link\" href=\"../ecommerce/\">Online stores</a></p>"
+    ],
+    [
+     "<p>Custom systems and subscription products: CRM, ERP, HR, clinic and retail systems.</p>",
+     "<p>Custom systems and subscription products: CRM, ERP, HR, clinic and retail systems.</p><p class=\"svclinks\"><a class=\"link\" href=\"../custom-software/\">Custom software</a><a class=\"link\" href=\"../mobile-apps/\">Apps</a></p>"
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "slug": "faq",
+   "replace": [
+    [
+     "A company site takes 3 to 5 weeks",
+     "A company site takes 4 to 6 weeks"
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "slug": "insights",
+   "title": "Articles on Websites, Systems and Arabic SEO | Reviv",
+   "description": "Practical articles on choosing systems, building stores, Arabic SEO and running operations, from the Reviv Solutions team.",
+   "h1": "Articles on websites, systems and SEO",
+   "replace": [
+    [
+     "Six notes, filtered by what you are dealing with. Nothing here is a new article; it is the work written down.",
+     "Seven articles, filtered by what you are dealing with."
+    ],
+    [
+     "Showing 6 of 6",
+     "Showing 7 of 7"
+    ],
+    [
+     "id=\"ins-list\">",
+     "id=\"ins-list\"><a class=\"acard reveal\" data-topic=\"store\" href=\"../shopify-vs-woocommerce/\"><h3>Shopify or WooCommerce for your store?</h3><p>How cost, payment and upkeep differ for stores in Egypt and Saudi Arabia, and when to choose each.</p><span class=\"arr\" aria-hidden=\"true\">→</span></a>"
+    ]
+   ]
+  },
+  {
+   "lang": "en",
+   "slug": "egypt",
+   "title": "Software & Web Design Company in Cairo, Egypt | Reviv",
+   "replace": []
+  },
+  {
+   "lang": "en",
+   "slug": "saudi-arabia",
+   "title": "Web Design & Software Company in Saudi Arabia | Reviv",
+   "description": "Websites, online stores, systems and SEO for companies in Riyadh, Jeddah and across Saudi Arabia. Remote delivery, written scope and a fixed price.",
+   "h1": "Software and web design for companies in Saudi Arabia",
+   "replace": [
+    [
+     "Riyadh and Jeddah are the two the workbook covers, but the work is not limited by city",
+     "Riyadh and Jeddah are the two we write about most, but the work is not limited by city"
+    ]
+   ]
+  }
+ ]
+}
