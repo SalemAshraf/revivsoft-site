@@ -36,10 +36,11 @@ def page(fn, L):
 <section class="end"><div class="w"><div class="fin"><div class="l"><h2>{t(f"شاهد {n}<br>على الحقيقة", f"See {n}<br>for real")}</h2><p>{d["fin"]}</p><div class="cta"><a class="b p" href="{url}" {ext}>{t(f"افتح موقع {n}", f"Open the {n} site")} {IC["ext"]}</a><a class="b" href="../contact/">{cons}</a></div></div><a class="win" href="{url}" {ext} tabindex="-1" aria-hidden="true"><div class="wb"><i></i><i></i><i></i><span>{d["domain"]}</span></div><img src="{A}{shot}" alt="" width="1040" height="699" loading="lazy"></a></div></div></section>
 </div>'''
 
-os.makedirs('dist', exist_ok=True)
-for fn in content.ALL:
-    for L in (0, 1):
-        slug = fn(lambda a, e: (a, e)[L])['slug']
-        h = page(fn, L)
-        open(f'dist/{IDS[slug][L]}.html', 'w').write(h)
-        print(IDS[slug][L], slug, L, len(h.encode()))
+if __name__ == '__main__':
+    os.makedirs('dist', exist_ok=True)
+    for fn in content.ALL:
+        for L in (0, 1):
+            slug = fn(lambda a, e: (a, e)[L])['slug']
+            h = page(fn, L)
+            open(f'dist/{IDS[slug][L]}.html', 'w').write(h)
+            print(IDS[slug][L], slug, L, len(h.encode()))
