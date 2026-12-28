@@ -66,7 +66,7 @@ function reviv_af_rewrite( $html ) {
 	}
 
 	// Links, canonical and hreflang, then og:url.
-	$out = preg_replace_callback( '~(\shref=["\'])' . $q . '(/ar/|/)(["\'#?])~', $swap, $html );
+	$out = preg_replace_callback( '~(\shref=["\'])' . $q . '(/ar/|/)(["\'#])~', $swap, $html );
 	$out = preg_replace_callback( '~(<meta property="og:url" content=")' . $q . '(/ar/|/)(")~', $swap, (string) $out );
 
 	// Structured data: the page entries move, the organisation stays at the root.
