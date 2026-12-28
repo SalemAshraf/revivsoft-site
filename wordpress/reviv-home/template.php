@@ -45,13 +45,12 @@ $heading   = fn( array $s ) => '<div class="rvh-hd"><h2>' . $s['title'] . '</h2>
 		<?php endforeach; ?>
 	</ul>
 	<div class="rvh-strip">
-		<?= file_get_contents( __DIR__ . '/img/platforms.svg' ) // phpcs:ignore -- local file. ?>
 		<p><?= $t['platforms'] ?></p>
 		<div class="rvh-track">
 			<?php foreach ( [ '', ' aria-hidden="true"' ] as $copy ) : ?>
 			<ul<?= $copy ?>>
 				<?php foreach ( $platforms as $name ) : ?>
-				<li><svg aria-hidden="true"><use href="#rvh-<?= strtolower( $name ) ?>"/></svg><b><?= $name ?></b></li>
+				<li><img src="<?= $img ?>platforms/<?= strtolower( $name ) ?>.svg" alt="" width="34" height="34"><b><?= $name ?></b></li>
 				<?php endforeach; ?>
 			</ul>
 			<?php endforeach; ?>
