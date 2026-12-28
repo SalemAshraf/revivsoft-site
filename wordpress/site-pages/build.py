@@ -1,6 +1,6 @@
 """Builds the site pages (Arabic + English) into dist/ with a manifest for the publisher."""
 import json, os, re, shutil
-import ui, main_pages, services, articles, cases, markets, dishbay
+import ui, main_pages, services, articles, cases, markets, dishbay, guides
 import importlib.util
 spec = importlib.util.spec_from_file_location('product_build', os.path.join(ui.HERE, '..', 'product-pages', 'build.py'))
 B = importlib.util.module_from_spec(spec); spec.loader.exec_module(B)
@@ -9,6 +9,9 @@ IDS = dict(services=(278, 234), products=(271, 227), work=(287, 243), branding=(
 IDS.update({'web-design': (284, 240), 'custom-software': (259, 215), 'erp-systems': (262, 218), 'hr-system': (267, 223), 'real-estate-crm': (272, 228), 'dental-clinic-software': (260, 216), 'whatsapp-automation': (285, 241), 'ai-automation': (252, 208), 'seo-services': (277, 233), 'systems-integration': (280, 236), 'shopify': (624, 626), 'wordpress': (628, 630), 'ecommerce': (632, 634), 'mobile-apps': (666, 668)})
 IDS.update({'sakn-desk-case': (275, 231), 'tibops-case': (282, 238), 'confirmship-case': (257, 213), 'saudi-arabia': (276, 232), 'egypt': (261, 217), 'alexandria': (253, 209), 'uae': (283, 239), 'kuwait': (269, 225)})
 IDS.update({'real-estate-crm-checklist': (273, 229), 'excel-to-erp': (263, 219), 'shift-attendance': (279, 235), 'clinic-no-shows': (255, 211), 'whatsapp-cod-confirmation': (286, 242), 'arabic-seo-basics': (254, 210)})
+
+# Drafts until the person approves them; the English ones have no page id yet.
+IDS.update({'ecommerce-website-cost': (683, 683001), 'shopify-vs-woocommerce': (684, 684001)})
 
 R = 'ريفيف سوليوشنز'
 # slug: (Arabic page title, search title, search description) for pages whose old text was colloquial or left Dishbay out
@@ -32,6 +35,7 @@ META = {
  'arabic-seo-basics': [('لماذا لا تظهر صفحاتك العربية في البحث؟', 'لماذا لا تظهر صفحاتك العربية في جوجل؟ 5 إصلاحات', 'خمسة أسباب تمنع الصفحات العربية من الظهور في البحث: روابط اللغات، وhreflang، والترجمة الآلية، والبطء، والصفحات الضعيفة.'), None]}
 DISH = [('ديش باي', 'ديش باي: منيو QR وطلبات للمطاعم والكافيهات | ريفيف', 'ديش باي منيو QR وإدارة طلبات للمطاعم والكافيهات: كود لكل ترابيزة، وطلبات على واتساب ولوحة التحكم، وكاشير وإحصائيات. جرّبه سبعة أيام مجانًا.'),
         ('Dishbay', 'Dishbay: QR menu and orders for restaurants | Reviv', 'Dishbay is a QR menu and order system for restaurants and cafés: a code per table, orders on WhatsApp and the dashboard, cashier and statistics. Seven days free.')]
+META.update(guides.META)
 SUFFIX = (f' | {R}', ' | Reviv Solutions')
 
 def fix(h): return re.sub(r'assets/product/site-dishbay-(ar|en)\.webp', 'assets/pages/site-dishbay-ar.webp', h)
@@ -40,7 +44,7 @@ def render(slug):
     if slug == 'dishbay':
         h = B.page(lambda t: dishbay.dishbay(t), ui.L)
         return fix(h)
-    for mod in (services, articles, cases, markets):
+    for mod in (services, articles, cases, markets, guides):
         pool = getattr(mod, 'AR')
         if slug in pool: th, body = mod.page(slug); break
     else: th, body = main_pages.ALL[slug]()

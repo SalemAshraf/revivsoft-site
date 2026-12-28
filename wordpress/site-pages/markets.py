@@ -41,14 +41,14 @@ def kind(i, h):
     """picture and service links for each of the five topics"""
     if 'ERP' in h and i == 1: return 'erp'
     if i == 0: return 'custom'
-    if re.search(r'سيو|SEO|تصميم|Websites|Web design', h) and not re.search(r'أتمتة|WhatsApp automation', h): return 'web'
+    if re.search(r'سيو|SEO|محركات البحث|تصميم|Websites|Web design', h) and not re.search(r'أتمتة|WhatsApp automation', h): return 'web'
     if re.search(r'أتمتة|واتساب|WhatsApp', h): return 'wa'
     return 'sys'
 def VIS(): return {
  'custom': (flow([('note', 'نطاق مكتوب|Written scope', 'معتمد|Approved'), ('layers', 'نسخة تجريبية|Staging copy', 'متاحة|Live'), ('key', 'الكود وقاعدة البيانات|Code and database', 'لك|Yours')]), [('الأنظمة المخصصة|Custom software', 'custom-software'), ('تطبيقات الجوال|Mobile apps', 'mobile-apps')]),
  'erp': (S('الفروع|Branches', ('الفرع الأول|Branch one', 'المخزون والفواتير|Stock and invoices', ('مطابق|Match', '')), ('الفرع الثاني|Branch two', 'المخزون والفواتير|Stock and invoices', ('مطابق|Match', '')), ('الفرع الثالث|Branch three', 'جرد اليوم|Counting today', ('مفتوح|Open', W))), [('أنظمة ERP|ERP systems', 'erp-systems'), ('ربط الأنظمة|Systems integration', 'systems-integration')]),
  'sys': ('<div class="gr g3 min">' + kpp('users', 'أفراد|Afrad', 'حضور ورواتب|Attendance and payroll') + kpp('home', 'سكن ديسك|Sakn Desk', 'عملاء ووحدات|Leads and units') + kpp('heart', 'طب أوبس|TibOps', 'مواعيد وملفات|Visits and files') + '</div>', [('الموارد البشرية|HR system', 'hr-system'), ('CRM للعقارات|Real-estate CRM', 'real-estate-crm'), ('أنظمة العيادات|Clinic systems', 'dental-clinic-software')]),
- 'web': (srp('تصميم متجر إلكتروني|online furniture store', 'متجر أثاث، اطلب من الجوال|Furniture store, order from your phone', 'example.com', 'تصفح المجموعات واختر موعد التوصيل.|Browse the collections and pick a delivery day.'), [('تصميم المواقع|Web design', 'web-design'), ('شوبيفاي|Shopify', 'shopify'), ('متجر إلكتروني|Online stores', 'ecommerce'), ('السيو|SEO', 'seo-services')]),
+ 'web': (srp('تصميم متجر إلكتروني|online furniture store', 'متجر أثاث، اطلب من الجوال|Furniture store, order from your phone', 'example.com', 'تصفح المجموعات واختر موعد التوصيل.|Browse the collections and pick a delivery day.'), [('تصميم المواقع|Web design', 'web-design'), ('شوبيفاي|Shopify', 'shopify'), ('ووردبريس|WordPress', 'wordpress'), ('متجر إلكتروني|Online stores', 'ecommerce'), ('السيو|SEO', 'seo-services')]),
  'wa': (chat(('أهلًا منى، نؤكد طلبك رقم 1048؟|Hi Mona, shall we confirm order 1048?', ['تأكيد|Confirm', 'إلغاء|Cancel']), '>تأكيد|Confirm'), [('أتمتة واتساب|WhatsApp automation', 'whatsapp-automation'), ('الاستضافة|Hosting', 'hosting')])}
 
 def page(slug):

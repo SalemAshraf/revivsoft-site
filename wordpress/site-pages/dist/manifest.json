@@ -325,6 +325,28 @@
    "lang": "ar"
   },
   {
+   "id": 683,
+   "file": "683.html",
+   "title": "تكلفة تصميم متجر إلكتروني في مصر والسعودية | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "تكلفة تصميم متجر إلكتروني في مصر والسعودية | ريفيف",
+    "rank_math_description": "كم تكلفة تصميم متجر إلكتروني؟ بنود التكلفة بالأرقام: اشتراك شوبيفاي، واستضافة ووكومرس، وعمولات الدفع، وما يرفع سعر التصميم أو يخفضه."
+   },
+   "name": "ecommerce-website-cost",
+   "lang": "ar"
+  },
+  {
+   "id": 684,
+   "file": "684.html",
+   "title": "شوبيفاي أم ووكومرس؟ مقارنة لمتاجر مصر والسعودية | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "شوبيفاي أم ووكومرس؟ مقارنة لمصر والسعودية | ريفيف",
+    "rank_math_description": "مقارنة بين شوبيفاي وووكومرس لمتاجر مصر والسعودية: التكلفة، ورسوم الدفع، والإدارة اليومية، والسيو، ومتى تختار كل منصة."
+   },
+   "name": "shopify-vs-woocommerce",
+   "lang": "ar"
+  },
+  {
    "slug": "dishbay",
    "parent": 0,
    "file": "dishbay-ar.html",
@@ -579,6 +601,28 @@
    "id": 210,
    "file": "210.html",
    "name": "arabic-seo-basics",
+   "lang": "en"
+  },
+  {
+   "id": 683001,
+   "file": "683001.html",
+   "title": "Ecommerce website cost in Egypt and Saudi Arabia | Reviv Solutions",
+   "meta": {
+    "rank_math_title": "Ecommerce website cost in Egypt and Saudi Arabia",
+    "rank_math_description": "What an online store costs, item by item: Shopify plans, WooCommerce hosting, payment fees, and what raises or lowers the design price."
+   },
+   "name": "ecommerce-website-cost",
+   "lang": "en"
+  },
+  {
+   "id": 684001,
+   "file": "684001.html",
+   "title": "Shopify or WooCommerce? A comparison for Egypt and KSA | Reviv Solutions",
+   "meta": {
+    "rank_math_title": "Shopify vs WooCommerce for stores in Egypt and KSA",
+    "rank_math_description": "Shopify or WooCommerce for a store in Egypt or Saudi Arabia: cost, payment fees, daily running, SEO, and when to choose each one."
+   },
+   "name": "shopify-vs-woocommerce",
    "lang": "en"
   },
   {
