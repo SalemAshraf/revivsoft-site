@@ -1,0 +1,196 @@
+{
+ "real-estate-crm-checklist": {
+  "h1": "Eight things to check before you buy a real-estate CRM.",
+  "lead": "Most CRM purchases fail on the same few points. Here is what to test before you pay, in the order that saves the most money.",
+  "intro": "A CRM is easy to demo and hard to live with. The demo shows a clean board with five leads on it; your office has four thousand, arriving from portals, WhatsApp and walk-ins, and two agents who both claim the same buyer. These are the checks that separate the two.",
+  "sec": [
+   [
+    "1. Where do leads actually come from?",
+    "List every source you use today: property portals, Facebook, WhatsApp, the phone, walk-ins, referrals. Then ask the vendor to show each one landing in the system with its source attached. A CRM that only understands manual entry turns your best channel into data entry."
+   ],
+   [
+    "2. Is unit availability one number?",
+    "Ask to see a unit marked reserved, then sold, then released, and watch what the availability report says after each step. If availability is a field someone edits by hand rather than a result of the reservations, two people will quote two different answers the same afternoon."
+   ],
+   [
+    "3. Does it hold rentals as well as sales?",
+    "If you manage rentals, the contract, the renewal date and the payment schedule have to live on the same customer record as the sale. Test a customer who has both at once. Systems that treat rentals as a separate module usually mean a second customer file."
+   ],
+   [
+    "4. Can you keep your own stage names?",
+    "Your team sells in stages it already understands. If the system forces its own pipeline, the first month is spent arguing about what stage a deal is in. Configurable stages, with reports that follow them, cost nothing to ask for."
+   ],
+   [
+    "5. What happens when an agent leaves?",
+    "Reassign a lead in the trial and check that the notes, calls and history move with it, and that the previous owner stays visible in the record. A CRM that loses history on reassignment teaches agents to keep their own spreadsheet on the side."
+   ],
+   [
+    "6. Arabic and English on the same record",
+    "If part of the team works in Arabic and management reads reports in English, test both on one record. A system that switches language per user but not per field produces reports nobody can read."
+   ],
+   [
+    "7. Can your current leads come across?",
+    "Ask for a real import of a sample of your own sheet, not a demo file, and look at what it does with duplicates and empty phone numbers. Anything the import cannot match should be listed for a person to decide, not dropped silently."
+   ],
+   [
+    "8. What does month two look like?",
+    "The demo is week one. Ask what support looks like in month two, who answers, and what a change costs after launch. A short setup engagement is fine; an open-ended consultancy is not."
+   ]
+  ]
+ },
+ "excel-to-erp": {
+  "h1": "When spreadsheets stop being enough for a growing company.",
+  "lead": "Excel is not the problem. The problem is five spreadsheets that no longer agree, and one person who knows how they connect.",
+  "intro": "Every company starts on spreadsheets, and that is the right call. The trouble starts later, when the same stock figure exists in three files, the month closes three weeks late, and the only person who understands the formulas is on holiday.",
+  "sec": [
+   [
+    "The signs, in the order they hurt",
+    "Stock that disagrees between the warehouse sheet and the sales sheet. Invoices rebuilt by hand every month. A branch reporting in its own format that someone re-types centrally. Numbers that change when a file is opened on another machine. Any two of those, and the spreadsheet is costing more than a system would."
+   ],
+   [
+    "What an ERP actually fixes first",
+    "Not everything at once. The first fix is one movement record: every sale, purchase and stock adjustment written once, with a time and a person. Once that exists, the stock report and the accounts report read the same source, and the argument about whose number is right disappears."
+   ],
+   [
+    "What it does not fix",
+    "A system does not decide your chart of accounts, your item structure or who may approve a discount. Those are decisions, and a project that starts before they are made turns into a very expensive way of discovering them. Write them down first; the configuration is the easy part."
+   ],
+   [
+    "The migration is the risky part",
+    "Opening balances and a physical stock count decide whether anyone trusts the system in month two. Count, reconcile against the old files, and only then go live. A migration that guesses opening stock produces reports that look right and are wrong, which is worse than no reports."
+   ],
+   [
+    "Keep something old, on purpose",
+    "Run the new system next to the old files for one close. When the two agree, retire the files. Companies that switch everything on one weekend spend the next month explaining differences they cannot reconstruct."
+   ],
+   [
+    "What waiting costs",
+    "A month closed three weeks late means every decision in that month was made on numbers nobody had checked. That is the real cost of staying on spreadsheets: not the licence fee you avoid, but the decisions taken on a figure that turns out to be wrong a fortnight later. Price the delay once, honestly, and the system usually looks cheap."
+   ]
+  ]
+ },
+ "shift-attendance": {
+  "h1": "Attendance and leave when your team works shifts.",
+  "lead": "Shift work breaks attendance systems designed for nine to five. Three rules fix most of it before any software is involved.",
+  "intro": "Most attendance systems assume everyone starts at nine. A workshop, a clinic and a cafe do not. Before choosing software, three rules decide whether the numbers will be trusted.",
+  "sec": [
+   [
+    "Rule one: the shift is the unit, not the day",
+    "Attendance should be recorded against a named shift with a start and an end, not against a calendar day. Two people can work the same date on different shifts, and a night shift that crosses midnight is one shift, not two attendance rows and a mystery."
+   ],
+   [
+    "Rule two: overtime needs a rule, not a total",
+    "Overtime is a calculation with conditions: after how many hours, at what multiplier, whether it needs approval in advance, and what happens when the shift runs late because the previous one did. Write those down as sentences. If you cannot, no system will guess them correctly."
+   ],
+   [
+    "Rule three: leave accrues, it is not remembered",
+    "A balance that a person maintains by hand is a balance that will be wrong. Accrual rules, carry-over limits and what happens when someone joins mid-month should be written once, applied by the system, and visible to the employee."
+   ],
+   [
+    "What to do before you buy anything",
+    "Take last month and calculate attendance, overtime and leave for one department by hand, then compare with what the payroll actually paid. The gap you find is the specification for whatever you buy next, and it is usually bigger than expected."
+   ],
+   [
+    "What the system still needs from you",
+    "Approvals have to happen somewhere, and managers have to open the thing. A system with self-service on the phone gets used; a portal nobody logs into produces the same spreadsheet as before, with extra steps."
+   ],
+   [
+    "The approval is the product",
+    "A manager who approves leave from a phone in ten seconds is the difference between a system that runs and one that gets bypassed. Whatever you choose, test the approval flow on a phone first, with a real request, before you look at a single report. If that step is annoying, the reports will be empty."
+   ]
+  ]
+ },
+ "clinic-no-shows": {
+  "h1": "Cutting no-shows in a dental clinic, without buying anything.",
+  "lead": "A no-show is usually a scheduling problem before it is a patient problem. Four changes cost nothing and move the number.",
+  "intro": "Every clinic knows its no-show rate roughly, and almost none measures it per day and per treatment. Before buying software, four changes to the way the appointment book works will move the number more than any feature.",
+  "sec": [
+   [
+    "Measure it first, for two weeks",
+    "Write down, per day, how many appointments were booked and how many did not arrive, split by treatment type and by how the appointment was made. Two weeks of that tells you whether the problem is a specific day, a specific treatment, or the whole book. Most clinics find it is concentrated, not spread evenly."
+   ],
+   [
+    "Remind at the right moment, not twice",
+    "A reminder the day before is standard. The one that changes behaviour is the morning-of message with the time, the address and a single word to reply if plans changed. Two reminders far apart beat five, and a reminder that cannot be answered is decoration."
+   ],
+   [
+    "Put a deposit on the long slots",
+    "A cleaning and a root canal are not the same risk. A small deposit on the treatments that take an hour or more filters the bookings that were never serious, and patients who intend to come do not object to it when it is explained in one sentence."
+   ],
+   [
+    "Record who did not come",
+    "A no-show that is not written down cannot be recognised next time, and the same patient books the same slot again. One field on the appointment, filled by the front desk at the end of the day, turns a vague feeling into a list."
+   ],
+   [
+    "Then let the software help",
+    "Once those four exist, a clinic system earns its place: reminders sent from the appointment itself, the no-show recorded in one tap, and the treatment history on the same record as the balance. Buying the system first usually automates a process nobody has decided on."
+   ],
+   [
+    "One person owns the list",
+    "The no-show list only works if someone reads it. Give it to one person at the front desk, once a day, with a script: we missed you on Tuesday, would you like the same time next week. That call, made from a list rather than from memory, is worth more than any reminder template."
+   ]
+  ]
+ },
+ "whatsapp-cod-confirmation": {
+  "h1": "What actually changes when you confirm cash-on-delivery orders on WhatsApp.",
+  "lead": "Confirmation is the cheapest place to save a parcel. Doing it by hand works until the volume arrives.",
+  "intro": "For a store selling cash on delivery, an unconfirmed order is a parcel travelling on hope. The confirmation step is where the order either becomes real or quietly dies, and it is usually the step with the least system behind it.",
+  "sec": [
+   [
+    "What the message has to contain",
+    "The order number, the item in plain words, the amount to be paid on delivery, and the address as the courier will use it. A customer confirming a total they did not see is not a confirmation. One question at the end, answerable with a single word."
+   ],
+   [
+    "When to send it",
+    "Within minutes of the order, not the next morning. The longer the gap, the more likely the customer has already changed their mind or ordered elsewhere, and a confirmation at that point just makes the cancellation official."
+   ],
+   [
+    "What to do with silence",
+    "Silence is not a cancellation. Send one reminder after a set interval, then leave the order unconfirmed and visible in a list for a person to call. Marking orders cancelled on silence alone throws away customers who were simply away from the phone."
+   ],
+   [
+    "What to measure",
+    "Three numbers: how many orders were sent a confirmation, how many answered, and how many of the answered ones were confirmed. Add the return rate per courier if you have it. Without those, the confirmation step is a habit rather than a decision."
+   ],
+   [
+    "Why the official platform matters",
+    "The connection has to run on the WhatsApp Business Platform with a verified business number. Unofficial libraries get numbers banned, and a banned number takes the order history with it. The templates are submitted for approval, which is also why the wording has to be honest."
+   ],
+   [
+    "Write the answer back to the order",
+    "The confirmation is only useful if the order knows the answer. If the reply lives in a WhatsApp thread and the store still says pending, someone reconciles the two by hand and the report is a guess. The answer belongs on the order, in the store, where the person packing the parcel can see it."
+   ]
+  ]
+ },
+ "arabic-seo-basics": {
+  "h1": "Why your Arabic pages do not rank, and the five fixes that come first.",
+  "lead": "Most Arabic sites are not beaten on keywords. They are beaten on structure, and it is fixable in a week.",
+  "intro": "Search work on an Arabic site usually starts with a keyword list and ends with a report nobody can act on. In most audits the problem is upstream of the words: the search engine cannot tell which page is the Arabic one, or the Arabic one is a translation of the English.",
+  "sec": [
+   [
+    "1. One URL per language, and say which is which",
+    "Arabic and English content on the same URL, switched by a cookie or a language toggle, gives the search engine one page and two languages. Separate URLs per language, with hreflang pointing at each other, is the fix, and it also makes reporting possible."
+   ],
+   [
+    "2. Stop translating the page",
+    "A machine-translated page reads like one to a native speaker, and it competes with neither language. The Arabic page should answer the question the Arabic searcher typed, in the words they used, which is often not the same question as the English one."
+   ],
+   [
+    "3. Fix the things that make a page slow",
+    "Uncompressed images, fonts loaded for three weights nobody uses, and a slider that loads every slide at once. On a phone on a mobile connection, which is how most Arabic traffic arrives, these cost more than any keyword choice."
+   ],
+   [
+    "4. Give each question its own page",
+    "One page listing six services ranks for none of them. A page per service, with its own questions answered, gives each search a page that deserves the position. That is why service pages carry their own problem list and their own questions."
+   ],
+   [
+    "5. Make the internal links say something",
+    "Links that say 'read more' tell a search engine nothing. Links that name the destination, from a service page to the product that does it, and back, do two jobs at once: they help a reader and they describe the relationship between pages."
+   ],
+   [
+    "The order to fix them in",
+    "Week one: separate URLs per language and hreflang, a sitemap that lists both, and Search Console on your own account so you can see what is indexed. Week two: speed and images. Week three onwards: pages and content, one question per page. Doing content first, on a site that cannot be indexed properly, is the most common way money is wasted on Arabic SEO."
+   ]
+  ]
+ }
+}

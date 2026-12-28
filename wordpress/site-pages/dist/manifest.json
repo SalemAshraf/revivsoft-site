@@ -1,0 +1,572 @@
+{
+ "assets": [
+  "site-dishbay-ar.webp",
+  "site.css",
+  "site.js"
+ ],
+ "pages": [
+  {
+   "id": 278,
+   "file": "278.html",
+   "name": "services",
+   "lang": "ar"
+  },
+  {
+   "id": 271,
+   "file": "271.html",
+   "title": "المنتجات | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "منتجات ريفيف: ديش باي وسكن ديسك وطب أوبس وأفراد",
+    "rank_math_description": "ستة أنظمة جاهزة بنيناها: ديش باي للمطاعم، وسكن ديسك للعقارات، وطب أوبس للعيادات، وأفراد للموارد البشرية، وجيم ديسك للبلايستيشن، وكونفيرم شيب للمتاجر."
+   },
+   "name": "products",
+   "lang": "ar"
+  },
+  {
+   "id": 287,
+   "file": "287.html",
+   "title": "أعمالنا | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "أعمال ريفيف: أنظمة ومواقع وهويات قبل وبعد",
+    "rank_math_description": "أنظمة تعمل اليوم للمطاعم والعقارات والعيادات والمتاجر، وهويات صممناها. كل مشروع بشكل العمل قبله وبعده."
+   },
+   "name": "work",
+   "lang": "ar"
+  },
+  {
+   "id": 288,
+   "file": "288.html",
+   "title": "تصميم الهويات | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "تصميم هوية بصرية وشعارات | ريفيف",
+    "rank_math_description": "هويات بصرية صممناها لكارتنتا وجيم ديسك وكونفيرم شيب وVysoya: فكرة الشعار والألوان والخطوط وأماكن الاستخدام."
+   },
+   "name": "branding",
+   "lang": "ar"
+  },
+  {
+   "id": 250,
+   "file": "250.html",
+   "title": "عن ريفيف | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "عن ريفيف سوليوشنز: شركة برمجيات في الإسكندرية",
+    "rank_math_description": "ريفيف سوليوشنز شركة برمجيات تبني المواقع والتطبيقات والأنظمة وأتمتة الذكاء الاصطناعي، وتشغّل ستة منتجات من بنائها، بالعربية والإنجليزية."
+   },
+   "name": "about",
+   "lang": "ar"
+  },
+  {
+   "id": 270,
+   "file": "270.html",
+   "title": "طريقة العمل | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "طريقة العمل في ريفيف: من أول مكالمة إلى الإطلاق",
+    "rank_math_description": "كيف نعمل في ريفيف سوليوشنز: نفهم ونصمم ونبني ونطلق، بنطاق مكتوب وسعر ثابت ودفعة كل أسبوعين ونسخة تجريبية قبل التشغيل."
+   },
+   "name": "process",
+   "lang": "ar"
+  },
+  {
+   "id": 258,
+   "file": "258.html",
+   "title": "تواصل معنا | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "تواصل مع ريفيف سوليوشنز: واتساب وبريد ونموذج",
+    "rank_math_description": "تواصل مع ريفيف سوليوشنز على واتساب أو البريد أو من خلال النموذج، واحجز استشارة مجانية لمشروعك."
+   },
+   "name": "contact",
+   "lang": "ar"
+  },
+  {
+   "id": 264,
+   "file": "264.html",
+   "title": "الأسئلة الشائعة | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "الأسئلة الشائعة: السعر وملكية الكود والدعم | ريفيف",
+    "rank_math_description": "إجابات مباشرة عن سعر المشروع ومدته وملكية الكود والدعم بعد الإطلاق والاستضافة والعمل بالعربية والإنجليزية."
+   },
+   "name": "faq",
+   "lang": "ar"
+  },
+  {
+   "id": 268,
+   "file": "268.html",
+   "title": "المقالات | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "مقالات عن الأنظمة والمواقع والسيو العربي | ريفيف",
+    "rank_math_description": "مقالات عملية عن CRM العقارات وأنظمة ERP والموارد البشرية والعيادات وتأكيد الطلبات على واتساب والسيو العربي."
+   },
+   "name": "insights",
+   "lang": "ar"
+  },
+  {
+   "id": 284,
+   "file": "284.html",
+   "name": "web-design",
+   "lang": "ar"
+  },
+  {
+   "id": 259,
+   "file": "259.html",
+   "name": "custom-software",
+   "lang": "ar"
+  },
+  {
+   "id": 262,
+   "file": "262.html",
+   "name": "erp-systems",
+   "lang": "ar"
+  },
+  {
+   "id": 267,
+   "file": "267.html",
+   "name": "hr-system",
+   "lang": "ar"
+  },
+  {
+   "id": 272,
+   "file": "272.html",
+   "name": "real-estate-crm",
+   "lang": "ar"
+  },
+  {
+   "id": 260,
+   "file": "260.html",
+   "name": "dental-clinic-software",
+   "lang": "ar"
+  },
+  {
+   "id": 285,
+   "file": "285.html",
+   "name": "whatsapp-automation",
+   "lang": "ar"
+  },
+  {
+   "id": 252,
+   "file": "252.html",
+   "name": "ai-automation",
+   "lang": "ar"
+  },
+  {
+   "id": 277,
+   "file": "277.html",
+   "name": "seo-services",
+   "lang": "ar"
+  },
+  {
+   "id": 280,
+   "file": "280.html",
+   "name": "systems-integration",
+   "lang": "ar"
+  },
+  {
+   "id": 624,
+   "file": "624.html",
+   "name": "shopify",
+   "lang": "ar"
+  },
+  {
+   "id": 628,
+   "file": "628.html",
+   "name": "wordpress",
+   "lang": "ar"
+  },
+  {
+   "id": 632,
+   "file": "632.html",
+   "name": "ecommerce",
+   "lang": "ar"
+  },
+  {
+   "id": 666,
+   "file": "666.html",
+   "name": "mobile-apps",
+   "lang": "ar"
+  },
+  {
+   "id": 275,
+   "file": "275.html",
+   "title": "دراسة حالة سكن ديسك | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "دراسة حالة سكن ديسك: من واتساب وإكسل إلى لوحة واحدة",
+    "rank_math_description": "كيف نقل مكتب عقاري عملاءه ووحداته وعقود الإيجار من واتساب وإكسل إلى لوحة واحدة. دراسة حالة من ريفيف سوليوشنز."
+   },
+   "name": "sakn-desk-case",
+   "lang": "ar"
+  },
+  {
+   "id": 282,
+   "file": "282.html",
+   "title": "دراسة حالة طب أوبس | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "دراسة حالة طب أوبس: من الدفتر الورقي إلى نظام واحد",
+    "rank_math_description": "كيف استبدلت عيادة الدفتر الورقي وكروت الجلسات بنظام واحد للاستقبال والأطباء. دراسة حالة من ريفيف سوليوشنز."
+   },
+   "name": "tibops-case",
+   "lang": "ar"
+  },
+  {
+   "id": 257,
+   "file": "257.html",
+   "title": "دراسة حالة كونفيرم شيب | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "دراسة حالة كونفيرم شيب: تأكيد الدفع عند الاستلام",
+    "rank_math_description": "كيف انتقل متجر من تأكيد طلبات الدفع عند الاستلام يدويًا إلى تأكيد تلقائي عبر واتساب. دراسة حالة من ريفيف سوليوشنز."
+   },
+   "name": "confirmship-case",
+   "lang": "ar"
+  },
+  {
+   "id": 276,
+   "file": "276.html",
+   "name": "saudi-arabia",
+   "lang": "ar"
+  },
+  {
+   "id": 261,
+   "file": "261.html",
+   "name": "egypt",
+   "lang": "ar"
+  },
+  {
+   "id": 253,
+   "file": "253.html",
+   "name": "alexandria",
+   "lang": "ar"
+  },
+  {
+   "id": 283,
+   "file": "283.html",
+   "name": "uae",
+   "lang": "ar"
+  },
+  {
+   "id": 269,
+   "file": "269.html",
+   "name": "kuwait",
+   "lang": "ar"
+  },
+  {
+   "id": 273,
+   "file": "273.html",
+   "title": "كيف تختار CRM عقاري؟ | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "كيف تختار CRM عقاري؟ 8 نقاط قبل التعاقد",
+    "rank_math_description": "قائمة عملية لمكاتب العقارات قبل شراء نظام CRM: مصادر العملاء، وإتاحة الوحدات، والإيجارات، واللغة، ونقل البيانات."
+   },
+   "name": "real-estate-crm-checklist",
+   "lang": "ar"
+  },
+  {
+   "id": 263,
+   "file": "263.html",
+   "title": "متى لا تعود ملفات إكسل كافية؟ | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "متى تنتقل من إكسل إلى نظام ERP؟ علامات واضحة",
+    "rank_math_description": "العلامات التي تقول إن شركتك كبرت على ملفات إكسل في المخزون والمبيعات والحسابات، وما يصلحه نظام ERP أولًا."
+   },
+   "name": "excel-to-erp",
+   "lang": "ar"
+  },
+  {
+   "id": 279,
+   "file": "279.html",
+   "title": "الحضور والإجازات في فرق الورديات | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "الحضور والانصراف بالورديات: 3 قواعد قبل البرنامج",
+    "rank_math_description": "كيف يُحسب الحضور بالورديات والوقت الإضافي وأرصدة الإجازات، والقواعد التي تكتبها قبل شراء نظام موارد بشرية."
+   },
+   "name": "shift-attendance",
+   "lang": "ar"
+  },
+  {
+   "id": 255,
+   "file": "255.html",
+   "title": "تقليل الغياب في عيادة الأسنان | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "تقليل غياب المرضى في عيادة الأسنان: خطوات عملية",
+    "rank_math_description": "طرق عملية لتقليل غياب المرضى: توقيت التذكير، وعربون المواعيد الطويلة، وتسجيل الغياب، ومسؤول واحد عن القائمة."
+   },
+   "name": "clinic-no-shows",
+   "lang": "ar"
+  },
+  {
+   "id": 286,
+   "file": "286.html",
+   "title": "تأكيد طلبات الدفع عند الاستلام على واتساب | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "تأكيد طلبات الدفع عند الاستلام على واتساب",
+    "rank_math_description": "كيف تؤكد طلبات الدفع عند الاستلام على واتساب: ماذا تكتب، ومتى ترسل، وماذا تفعل عند عدم الرد، وما الذي تقيسه."
+   },
+   "name": "whatsapp-cod-confirmation",
+   "lang": "ar"
+  },
+  {
+   "id": 254,
+   "file": "254.html",
+   "title": "لماذا لا تظهر صفحاتك العربية في البحث؟ | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "لماذا لا تظهر صفحاتك العربية في جوجل؟ 5 إصلاحات",
+    "rank_math_description": "خمسة أسباب تمنع الصفحات العربية من الظهور في البحث: روابط اللغات، وhreflang، والترجمة الآلية، والبطء، والصفحات الضعيفة."
+   },
+   "name": "arabic-seo-basics",
+   "lang": "ar"
+  },
+  {
+   "slug": "dishbay",
+   "parent": 0,
+   "file": "dishbay-ar.html",
+   "title": "ديش باي | ريفيف سوليوشنز",
+   "meta": {
+    "rank_math_title": "ديش باي: منيو QR وطلبات للمطاعم والكافيهات | ريفيف",
+    "rank_math_description": "ديش باي منيو QR وإدارة طلبات للمطاعم والكافيهات: كود لكل ترابيزة، وطلبات على واتساب ولوحة التحكم، وكاشير وإحصائيات. جرّبه سبعة أيام مجانًا."
+   },
+   "name": "dishbay",
+   "lang": "ar"
+  },
+  {
+   "id": 234,
+   "file": "234.html",
+   "name": "services",
+   "lang": "en"
+  },
+  {
+   "id": 227,
+   "file": "227.html",
+   "title": "Products | Reviv Solutions",
+   "meta": {
+    "rank_math_title": "Products: Dishbay, Sakn Desk, TibOps, Afrad and more",
+    "rank_math_description": "Six ready systems from Reviv: Dishbay for restaurants, Sakn Desk for real estate, TibOps for clinics, Afrad for HR, GameDesk for cafés, ConfirmShip for stores."
+   },
+   "name": "products",
+   "lang": "en"
+  },
+  {
+   "id": 243,
+   "file": "243.html",
+   "name": "work",
+   "lang": "en"
+  },
+  {
+   "id": 244,
+   "file": "244.html",
+   "name": "branding",
+   "lang": "en"
+  },
+  {
+   "id": 206,
+   "file": "206.html",
+   "title": "About | Reviv Solutions",
+   "meta": {
+    "rank_math_title": "About Reviv Solutions: a small software company",
+    "rank_math_description": "Reviv Solutions is a software company. Six products of our own, client systems built to order, AI automation, websites and hosting, in Arabic and English."
+   },
+   "name": "about",
+   "lang": "en"
+  },
+  {
+   "id": 226,
+   "file": "226.html",
+   "name": "process",
+   "lang": "en"
+  },
+  {
+   "id": 214,
+   "file": "214.html",
+   "name": "contact",
+   "lang": "en"
+  },
+  {
+   "id": 220,
+   "file": "220.html",
+   "name": "faq",
+   "lang": "en"
+  },
+  {
+   "id": 224,
+   "file": "224.html",
+   "name": "insights",
+   "lang": "en"
+  },
+  {
+   "id": 240,
+   "file": "240.html",
+   "name": "web-design",
+   "lang": "en"
+  },
+  {
+   "id": 215,
+   "file": "215.html",
+   "name": "custom-software",
+   "lang": "en"
+  },
+  {
+   "id": 218,
+   "file": "218.html",
+   "name": "erp-systems",
+   "lang": "en"
+  },
+  {
+   "id": 223,
+   "file": "223.html",
+   "name": "hr-system",
+   "lang": "en"
+  },
+  {
+   "id": 228,
+   "file": "228.html",
+   "name": "real-estate-crm",
+   "lang": "en"
+  },
+  {
+   "id": 216,
+   "file": "216.html",
+   "name": "dental-clinic-software",
+   "lang": "en"
+  },
+  {
+   "id": 241,
+   "file": "241.html",
+   "name": "whatsapp-automation",
+   "lang": "en"
+  },
+  {
+   "id": 208,
+   "file": "208.html",
+   "name": "ai-automation",
+   "lang": "en"
+  },
+  {
+   "id": 233,
+   "file": "233.html",
+   "name": "seo-services",
+   "lang": "en"
+  },
+  {
+   "id": 236,
+   "file": "236.html",
+   "name": "systems-integration",
+   "lang": "en"
+  },
+  {
+   "id": 626,
+   "file": "626.html",
+   "name": "shopify",
+   "lang": "en"
+  },
+  {
+   "id": 630,
+   "file": "630.html",
+   "name": "wordpress",
+   "lang": "en"
+  },
+  {
+   "id": 634,
+   "file": "634.html",
+   "name": "ecommerce",
+   "lang": "en"
+  },
+  {
+   "id": 668,
+   "file": "668.html",
+   "name": "mobile-apps",
+   "lang": "en"
+  },
+  {
+   "id": 231,
+   "file": "231.html",
+   "name": "sakn-desk-case",
+   "lang": "en"
+  },
+  {
+   "id": 238,
+   "file": "238.html",
+   "name": "tibops-case",
+   "lang": "en"
+  },
+  {
+   "id": 213,
+   "file": "213.html",
+   "name": "confirmship-case",
+   "lang": "en"
+  },
+  {
+   "id": 232,
+   "file": "232.html",
+   "name": "saudi-arabia",
+   "lang": "en"
+  },
+  {
+   "id": 217,
+   "file": "217.html",
+   "name": "egypt",
+   "lang": "en"
+  },
+  {
+   "id": 209,
+   "file": "209.html",
+   "name": "alexandria",
+   "lang": "en"
+  },
+  {
+   "id": 239,
+   "file": "239.html",
+   "name": "uae",
+   "lang": "en"
+  },
+  {
+   "id": 225,
+   "file": "225.html",
+   "name": "kuwait",
+   "lang": "en"
+  },
+  {
+   "id": 229,
+   "file": "229.html",
+   "name": "real-estate-crm-checklist",
+   "lang": "en"
+  },
+  {
+   "id": 219,
+   "file": "219.html",
+   "name": "excel-to-erp",
+   "lang": "en"
+  },
+  {
+   "id": 235,
+   "file": "235.html",
+   "name": "shift-attendance",
+   "lang": "en"
+  },
+  {
+   "id": 211,
+   "file": "211.html",
+   "name": "clinic-no-shows",
+   "lang": "en"
+  },
+  {
+   "id": 242,
+   "file": "242.html",
+   "name": "whatsapp-cod-confirmation",
+   "lang": "en"
+  },
+  {
+   "id": 210,
+   "file": "210.html",
+   "name": "arabic-seo-basics",
+   "lang": "en"
+  },
+  {
+   "slug": "dishbay",
+   "parent": 204,
+   "file": "dishbay-en.html",
+   "title": "Dishbay | Reviv Solutions",
+   "meta": {
+    "rank_math_title": "Dishbay: QR menu and orders for restaurants | Reviv",
+    "rank_math_description": "Dishbay is a QR menu and order system for restaurants and cafés: a code per table, orders on WhatsApp and the dashboard, cashier and statistics. Seven days free."
+   },
+   "name": "dishbay",
+   "lang": "en"
+  }
+ ]
+}

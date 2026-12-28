@@ -1,0 +1,212 @@
+{
+ "sakn-desk-case": {
+  "h1": "A real-estate brokerage moved its leads, units and rental contracts out of WhatsApp and into one board.",
+  "lead": "Sakn Desk started as the system we needed for our own real-estate work and became a product other brokerages use. This is what it replaced and what it does now.",
+  "story": [
+   [
+    "The situation",
+    "Leads arrived on WhatsApp and phone calls, were written on paper, and disappeared when the agent handling them left. Unit availability lived in a spreadsheet that two people edited."
+   ],
+   [
+    "What we built",
+    "A lead board by stage with source and owner, a unit inventory tied to projects, a follow-up calendar, and rental contracts with renewals and a payment schedule. Arabic and English on the same account."
+   ],
+   [
+    "What changed",
+    "Every lead has an owner and a next action, so a handover no longer loses the history. Unit status is one record instead of a spreadsheet. Rentals renew from the system rather than from memory."
+   ],
+   [
+    "What it runs on",
+    "A web application with a database per company, Arabic and English with right to left, reports per stage and per agent. It is live at sakndesk.com."
+   ]
+  ],
+  "ba": [
+   [
+    "Who owns a lead",
+    "A name arrived on WhatsApp or a call and stayed in that person phone. Nobody could say who was following it.",
+    "Every lead has an owner, a stage and the date of the last contact on the record."
+   ],
+   [
+    "Is the unit still available",
+    "Two people edited the same spreadsheet, so the answer depended on who you asked and when.",
+    "One unit record with its reservations and price history, read by the sales floor, the manager and the site."
+   ],
+   [
+    "When an agent leaves",
+    "The pipeline left with them, and the new agent started from the customer name.",
+    "The history stays on the lead. The next agent opens the file and continues from the last real conversation."
+   ],
+   [
+    "Rental renewals",
+    "Renewal dates were remembered, and the payment schedule lived in a notebook.",
+    "The renewal date and the payment schedule sit on the contract, with a reminder before each one."
+   ],
+   [
+    "What the pipeline is worth",
+    "A figure assembled on a Friday from memory and a spreadsheet.",
+    "Reports per stage, per source and per agent, built from the same records the team works in every day."
+   ]
+  ],
+  "fit": [
+   "Leads arrive on WhatsApp and nobody owns them",
+   "Unit availability lives in a spreadsheet two people edit",
+   "Renewal dates are in someone head or a notebook",
+   "Handing a customer to another agent loses the history",
+   "Nobody can state the pipeline value today without asking"
+  ],
+  "faq": [
+   [
+    "Does this need a project, or can we start on the product?",
+    "The product. You open an account, import the lead sheet and the unit list, and configure stages. Setup with us is a short engagement, not a build."
+   ],
+   [
+    "What happens to the leads we already have?",
+    "They are imported and de-duplicated. Anything ambiguous is listed for a person to decide before it enters the board, so nothing is silently merged."
+   ],
+   [
+    "Can we keep our own stage names?",
+    "Yes. Stages and sources are configurable, and the reports follow the stages you define rather than a fixed pipeline."
+   ]
+  ]
+ },
+ "tibops-case": {
+  "h1": "A clinic replaced its paper diary and session cards with a system the front desk and the doctors both open.",
+  "lead": "Clinics that sell treatment packages in sessions have two records: the appointment book and the card that counts the sessions. TibOps puts both in one patient file.",
+  "story": [
+   [
+    "The situation",
+    "Appointments were booked on WhatsApp and written in a diary. Session packages were counted on paper cards, so the balance was only as good as the card."
+   ],
+   [
+    "What we built",
+    "An appointment calendar per doctor and room, a patient file with visits and medical records, session packages that count down, invoices with balances, and stock with a physical count."
+   ],
+   [
+    "What changed",
+    "The front desk books into the same calendar the doctor sees, so double bookings stop. A package balance is a number in the file, not a card in a drawer. Stock is counted against the system, not guessed."
+   ],
+   [
+    "What it runs on",
+    "A web application for the front desk and the doctors, with permissions per role, Arabic and English. Live at clinic.sakndesk.com."
+   ]
+  ],
+  "ba": [
+   [
+    "Booking an appointment",
+    "Booked on WhatsApp and written in a paper diary, so a double booking was found when both patients arrived.",
+    "A calendar per doctor and per room, and the conflict shows at the moment of booking, while the patient is still on the phone."
+   ],
+   [
+    "A package of sessions",
+    "Counted on a paper card in a drawer. The balance was only as good as the card.",
+    "The balance sits on the patient record and counts down as each session is used."
+   ],
+   [
+    "The patient file",
+    "A folder, a phone photo of an X-ray, and notes that lived with whoever saw the patient.",
+    "Visits, notes, the forms your practice uses and the images attached to the visit, with access per role."
+   ],
+   [
+    "Daily collection",
+    "Cash counted at closing without the invoices beside it.",
+    "Invoices tied to visits, so the unpaid balance is visible from the first day rather than at month end."
+   ],
+   [
+    "Consumables",
+    "Stock counted when someone suspected a problem.",
+    "Stock deducted as it is used, and a physical count reconciled against the system."
+   ]
+  ],
+  "fit": [
+   "Appointments are booked on WhatsApp and written in a diary",
+   "Session packages are counted on a paper card",
+   "The patient file is a folder and photos on a phone",
+   "Cash is counted at closing without the invoices beside it",
+   "Consumables are counted when someone suspects a problem"
+  ],
+  "faq": [
+   [
+    "Can we run it beside the paper diary first?",
+    "Yes, and that is what we recommend: two weeks with both open, then the diary goes once appointments and collection match."
+   ],
+   [
+    "Does it handle more than one branch?",
+    "Branches are separate, each with its own rooms and staff, and management reads the combined reports."
+   ],
+   [
+    "Where do medical records live?",
+    "On the visit, with the forms your practice uses and the images attached. Access is per role and the record keeps its history when a doctor leaves."
+   ]
+  ]
+ },
+ "confirmship-case": {
+  "h1": "A store stopped confirming cash-on-delivery orders by hand and let WhatsApp do it.",
+  "lead": "Cash-on-delivery orders only become real when someone confirms them. ConfirmShip sends that message, reads the answer and updates the store, so nobody types the same confirmation fifty times a day.",
+  "story": [
+   [
+    "The situation",
+    "Every COD order needed a WhatsApp message from a person, and the order status in the store was updated by hand afterwards. Unconfirmed orders shipped and came back."
+   ],
+   [
+    "What we built",
+    "A WhatsApp confirmation sent on every new order, the customer reply captured and written back to the order, shipping updates on the same thread, abandoned checkout recovery, and message templates with reminders."
+   ],
+   [
+    "What changed",
+    "Confirmation happens without anyone typing. The order status in Shopify or WooCommerce reflects the customer answer, so the packing list is built from confirmed orders only."
+   ],
+   [
+    "What it runs on",
+    "The WhatsApp Business Platform for messaging, with connectors for Shopify and WooCommerce tested end to end on a live store. Live at confirmship.sakndesk.com."
+   ]
+  ],
+  "ba": [
+   [
+    "Confirming an order",
+    "A person opened WhatsApp and typed the confirmation, one order at a time, between other work.",
+    "The confirmation goes out automatically on every new order, in your words, within minutes."
+   ],
+   [
+    "The order status",
+    "The status was edited afterwards, if someone remembered, so the store and the chat disagreed.",
+    "The customer answer is written back to the order, so the store shows confirmed or cancelled with nobody typing."
+   ],
+   [
+    "Unconfirmed parcels",
+    "Orders nobody answered still shipped, and came back at your cost.",
+    "An unconfirmed order stays out of the packing list until an answer arrives."
+   ],
+   [
+    "Delivery questions",
+    "Answered by sending a screenshot of a tracking page, one customer at a time.",
+    "Shipping updates go out on the same thread, from the order status, so the question is answered before it is asked."
+   ],
+   [
+    "How many were confirmed",
+    "Unknown. The share of orders that never answered was invisible.",
+    "A daily confirmation rate, unanswered orders and recovered checkouts, per store."
+   ]
+  ],
+  "fit": [
+   "Someone types the confirmation for each cash-on-delivery order",
+   "The order status is edited by hand after the customer answers",
+   "Unconfirmed orders still get packed and shipped",
+   "Delivery questions are answered with a tracking screenshot",
+   "We cannot say our confirmation rate this week"
+  ],
+  "faq": [
+   [
+    "Do we need to change our store theme?",
+    "No. The app connects to Shopify or WooCommerce and works from the order status. The theme is untouched."
+   ],
+   [
+    "What if the customer does not reply?",
+    "The order stays unconfirmed and appears in the report, and one reminder can be sent. Silence alone does not cancel an order."
+   ],
+   [
+    "Whose number does the customer see?",
+    "Your verified business number on the WhatsApp Business Platform, not a personal number."
+   ]
+  ]
+ }
+}

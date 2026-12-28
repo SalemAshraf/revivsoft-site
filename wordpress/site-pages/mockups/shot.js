@@ -1,4 +1,4 @@
-const p=require('playwright'),fs=require('fs');(async()=>{const S=+(process.argv[2]||1),only=process.argv.slice(3);const D=__dirname+'/',PP=D+'../product-pages/',O='/home/user/pdp/out/sp/';fs.mkdirSync(O,{recursive:true});
+const p=require('playwright'),fs=require('fs');(async()=>{const S=+(process.argv[2]||1),only=process.argv.slice(3);const D=__dirname+'/',PP=D+'../../product-pages/',O='/home/user/pdp/out/sp/';fs.mkdirSync(O,{recursive:true});
 const b=await p.chromium.launch();const x=await b.newContext({viewport:{width:1440,height:900},deviceScaleFactor:S,ignoreHTTPSErrors:true});
 await x.route('**/assets/product/site-dishbay-ar.webp',r=>r.fulfill({path:PP+'img/site-dishbay-ar.webp'}));
 const css=fs.readFileSync(PP+'product.css','utf8')+fs.readFileSync(D+'site.css','utf8')+'.rvp-dishbay{--ac:#f2a22c;--on:#2b0713;--dk:#8a1c40;--dk2:#5d1029;--p1:#3f0b1d;--p2:#8a1c40;--pg:#f2a22c;--sf:#fbe6ec;--sfi:#7a1636}.rvp-dishbay h1{font-size:41px;line-height:1.4}.rvp-dishbay .vw .wh{background:var(--dk)}.rvp-dishbay .vw .scr{background:#eef1f2}[class*=consent],[id*=consent],.wa-float,.progress{display:none!important}';
