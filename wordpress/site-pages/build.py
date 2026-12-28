@@ -10,7 +10,7 @@ IDS.update({'web-design': (284, 240), 'custom-software': (259, 215), 'erp-system
 IDS.update({'sakn-desk-case': (275, 231), 'tibops-case': (282, 238), 'confirmship-case': (257, 213), 'saudi-arabia': (276, 232), 'egypt': (261, 217), 'alexandria': (253, 209), 'uae': (283, 239), 'kuwait': (269, 225)})
 IDS.update({'real-estate-crm-checklist': (273, 229), 'excel-to-erp': (263, 219), 'shift-attendance': (279, 235), 'clinic-no-shows': (255, 211), 'whatsapp-cod-confirmation': (286, 242), 'arabic-seo-basics': (254, 210)})
 
-# Drafts until the person approves them.
+# The buying guides (guides.py), published 2026-12-28.
 IDS.update({'ecommerce-website-cost': (683, 807), 'shopify-vs-woocommerce': (684, 808)})
 
 R = 'ريفيف سوليوشنز'

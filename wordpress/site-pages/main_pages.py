@@ -1,7 +1,7 @@
 """Hubs and company pages: services, products, work, branding, about, process, contact, faq, insights."""
 import ui
 from ui import *
-from articles import S, W, N, X, META as AMETA, ORDER as AORDER, teaser
+from articles import S, W, N, X, META as AMETA, ORDER as AORDER, GUIDES, teaser
 from services import NAMES, msg_order
 OKK = ('معتمد|Approved', '')
 def pl(xs_): return pills([(NAMES[s], f'../{s}/') for s in xs_])
@@ -113,6 +113,6 @@ def insights():
     v = S('قائمة الفحص|Checklist', ('ملكية العميل|Lead owner', 'مسؤول ومرحلة لكل عميل|An owner and a stage', ('مهم|Key', '')), ('مخزون الوحدات|Unit inventory', 'سجل واحد لا ملف|One record, not a file', ('مهم|Key', '')), ('تجديد العقود|Renewals', 'تنبيه قبل الموعد|A reminder in time', ('راجع|Check', W)), ('خروج البيانات|Getting data out', 'تصدير كامل|A full export', ('اسأل|Ask', N)))
     feat = f'<div class="rw th-gx full" data-c="re"><div class="l"><small class="kk">{m["k"]}</small><h2>{m["h"]}</h2><p>أغلب قرارات نظام CRM تتعثر في النقاط نفسها. هذه هي القائمة التي نراجعها مع أي مكتب عقاري.|Most CRM decisions fail on the same few points. This is the list we go through with any brokerage.</p><div class="cta">{a("../real-estate-crm-checklist/", f"<span>اقرأ المقال|Read the article</span>{arr}", "b p")}</div></div><div class="v" aria-hidden="true">{v}</div></div>'
     ask = f'<div class="k cl0 ask"><h3>لديك سؤال لم نكتب عنه؟|A question we have not covered?</h3><p>أرسله على واتساب، ونجيبك مباشرة.|Send it on WhatsApp and we answer you directly.</p>{a(WA, "أرسل سؤالك|Send your question")}</div>'
-    return 'o', hero(head('doc', 'المقالات|Insights', t('مقالات عن الأنظمة <em>والمتاجر والسيو العربي</em>', 'Insights on systems, <em>stores and Arabic SEO</em>'), 'إجابات عملية عن الأسئلة التي تسبق أي مشروع.|Practical answers to the questions that come before any project.', '') + f) + sec(f'<div class="gr g3" data-list>{feat}' + ''.join(teaser(s) for s in AORDER[1:]) + ask + '</div>') + end(t('المقال مفيد،<br>والتطبيق أهم', 'Reading helps.<br>Doing helps more'), 'نراجع معك وضعك الحالي في استشارة مجانية.|We go through where you stand in a free consultation.')
+    return 'o', hero(head('doc', 'المقالات|Insights', t('مقالات عن الأنظمة <em>والمتاجر والسيو العربي</em>', 'Insights on systems, <em>stores and Arabic SEO</em>'), 'إجابات عملية عن الأسئلة التي تسبق أي مشروع.|Practical answers to the questions that come before any project.', '') + f) + sec(f'<div class="gr g3" data-list>{feat}' + ''.join(teaser(s) for s in GUIDES + AORDER[1:]) + ask + '</div>') + end(t('المقال مفيد،<br>والتطبيق أهم', 'Reading helps.<br>Doing helps more'), 'نراجع معك وضعك الحالي في استشارة مجانية.|We go through where you stand in a free consultation.')
 
 ALL = dict(services=services, products=products, work=work, branding=branding, about=about, process=process, contact=contact, faq=faqs, insights=insights)

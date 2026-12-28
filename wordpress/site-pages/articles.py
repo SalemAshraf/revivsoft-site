@@ -43,9 +43,13 @@ def META(): return {
    mid=(5, flow([('cart', 'طلب جديد|New order', '20:14'), ('chat', 'رسالة التأكيد|Confirmation sent', '20:14'), ('ck', 'الرد على الطلب|Answer on the order', '20:17')])), links=['whatsapp-automation', 'confirmship', 'ecommerce', 'shopify'], tool='calc'),
  'arabic-seo-basics': dict(c='pu', k='سيو عربي|Arabic SEO', f='seo', h='لماذا لا تظهر صفحاتك العربية في البحث؟|Why your Arabic pages do not rank', p='المشكلة غالبًا في البنية، لا في الكلمات.|It is usually structure, not keywords.', v='<div class="sr1">' + srp('تصميم مواقع|web design', 'صفحتك هنا|Your page here', 'example.com', 'عنوان واضح ووصف يجيب.|A clear title and an answer.') + '</div>',
    stage=abs_('<div class="stk">' + srp('تصميم متجر إلكتروني', 'تصميم متجر إلكتروني', 'company.com/', 'صفحة عربية مكتوبة لقارئ عربي.') + srp('ecommerce website design', 'Ecommerce website design', 'company.com/en/', 'An English page for an English reader.') + '</div>', 'top:0;inset-inline:60px 20px'), fl=('globe', 'صفحتان، لا ترجمة|Two pages, not a translation', 'مرتبطتان بـ hreflang|Linked with hreflang'),
-   mid=(3, cmp('note', t('صفحة واحدة<br>لست خدمات', 'One page,<br>six services'), 'layers', t('صفحة لكل<br>خدمة', 'A page per<br>service'))), links=['seo-services', 'web-design', 'wordpress'])}
+   mid=(3, cmp('note', t('صفحة واحدة<br>لست خدمات', 'One page,<br>six services'), 'layers', t('صفحة لكل<br>خدمة', 'A page per<br>service'))), links=['seo-services', 'web-design', 'wordpress']),
+ # The two buying guides (text in guides.py): only their cards are here.
+ 'ecommerce-website-cost': dict(c='o', k='متاجر|Stores', f='st', h='كم تكلفة تصميم متجر إلكتروني؟|What does an online store cost?', p='البنود بالأرقام، وما يرفع السعر أو يخفضه.|Each cost with numbers, and what moves the price.', v=S('بنود التكلفة|What you pay for', ('المنصة|Platform', 'كل شهر أو سنة|Monthly or yearly', ('متكرر|Repeats', W)), ('التصميم|Design', 'حسب النطاق|By scope', ('مرة واحدة|Once', '')))),
+ 'shopify-vs-woocommerce': dict(c='gn', k='متاجر|Stores', f='st', h='شوبيفاي أم ووكومرس؟|Shopify or WooCommerce?', p='مقارنة لمن يبيع في مصر أو السعودية.|A comparison for stores in Egypt or Saudi Arabia.', v=icons('shopify', 'woocommerce'))}
 OKT = 'تم|Done'
 ORDER = list(AR)
+GUIDES = ['ecommerce-website-cost', 'shopify-vs-woocommerce']
 
 def teaser(slug, big=False):
     m = META()[slug]
