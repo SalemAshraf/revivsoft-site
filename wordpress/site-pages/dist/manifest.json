@@ -162,24 +162,36 @@
   {
    "id": 624,
    "file": "624.html",
+   "meta": {
+    "rank_math_rich_snippet": "off"
+   },
    "name": "shopify",
    "lang": "ar"
   },
   {
    "id": 628,
    "file": "628.html",
+   "meta": {
+    "rank_math_rich_snippet": "off"
+   },
    "name": "wordpress",
    "lang": "ar"
   },
   {
    "id": 632,
    "file": "632.html",
+   "meta": {
+    "rank_math_rich_snippet": "off"
+   },
    "name": "ecommerce",
    "lang": "ar"
   },
   {
    "id": 666,
    "file": "666.html",
+   "meta": {
+    "rank_math_rich_snippet": "off"
+   },
    "name": "mobile-apps",
    "lang": "ar"
   },
@@ -319,7 +331,8 @@
    "title": "ديش باي | ريفيف سوليوشنز",
    "meta": {
     "rank_math_title": "ديش باي: منيو QR وطلبات للمطاعم والكافيهات | ريفيف",
-    "rank_math_description": "ديش باي منيو QR وإدارة طلبات للمطاعم والكافيهات: كود لكل ترابيزة، وطلبات على واتساب ولوحة التحكم، وكاشير وإحصائيات. جرّبه سبعة أيام مجانًا."
+    "rank_math_description": "ديش باي منيو QR وإدارة طلبات للمطاعم والكافيهات: كود لكل ترابيزة، وطلبات على واتساب ولوحة التحكم، وكاشير وإحصائيات. جرّبه سبعة أيام مجانًا.",
+    "rank_math_rich_snippet": "off"
    },
    "name": "dishbay",
    "lang": "ar"
@@ -451,24 +464,36 @@
   {
    "id": 626,
    "file": "626.html",
+   "meta": {
+    "rank_math_rich_snippet": "off"
+   },
    "name": "shopify",
    "lang": "en"
   },
   {
    "id": 630,
    "file": "630.html",
+   "meta": {
+    "rank_math_rich_snippet": "off"
+   },
    "name": "wordpress",
    "lang": "en"
   },
   {
    "id": 634,
    "file": "634.html",
+   "meta": {
+    "rank_math_rich_snippet": "off"
+   },
    "name": "ecommerce",
    "lang": "en"
   },
   {
    "id": 668,
    "file": "668.html",
+   "meta": {
+    "rank_math_rich_snippet": "off"
+   },
    "name": "mobile-apps",
    "lang": "en"
   },
@@ -563,7 +588,8 @@
    "title": "Dishbay | Reviv Solutions",
    "meta": {
     "rank_math_title": "Dishbay: QR menu and orders for restaurants | Reviv",
-    "rank_math_description": "Dishbay is a QR menu and order system for restaurants and cafés: a code per table, orders on WhatsApp and the dashboard, cashier and statistics. Seven days free."
+    "rank_math_description": "Dishbay is a QR menu and order system for restaurants and cafés: a code per table, orders on WhatsApp and the dashboard, cashier and statistics. Seven days free.",
+    "rank_math_rich_snippet": "off"
    },
    "name": "dishbay",
    "lang": "en"

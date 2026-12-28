@@ -57,6 +57,7 @@ if __name__ == '__main__':
             p = dict(id=ids[ui.L], file=f'{ids[ui.L]}.html') if ids else dict(slug='dishbay', parent=(0, 204)[ui.L], file=f'dishbay-{("ar", "en")[ui.L]}.html')
             if m: p.update(title=m[0] + SUFFIX[ui.L], meta=dict(rank_math_title=m[1], rank_math_description=m[2]))
             if m: assert len(m[1]) <= 62 and len(m[2]) <= 165, (slug, len(m[1]), len(m[2]))
+            if slug in ('shopify', 'wordpress', 'ecommerce', 'mobile-apps', 'dishbay'): p.setdefault('meta', {})['rank_math_rich_snippet'] = 'off'  # the theme writes the structured data
             p['name'] = slug; p['lang'] = ('ar', 'en')[ui.L]
             open(f'dist/{p["file"]}', 'w').write(h); pages.append(p)
     for f in ('site.css', 'site.js'): shutil.copy(f, 'dist/assets/')
